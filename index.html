@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <title>未命名页面</title>
+        <style>
+            body {
+                background: linear-gradient(135deg, #ffeef5 0%, #e0f7fa 100%);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+                font-family: "Microsoft YaHei", sans-serif;
+            }
+            .card  {
+                background-color: #ffffff;
+                border: 3px solid #80deea;
+                border-radius: 20px;
+                padding: 10px 40px;
+                text-align: center;
+                box-shadow: 0 8px 20px rgba(128, 222, 234, 0.25);
+            
+            }
+            h1{
+                color: #39c5bb;
+                margin-bottom: 10px;
+            }
+            p{
+                color: #f48fb1;
+                font-size: 16px;
+            }
+            .tw-link {
+                color: #39c5bb;
+                text-decoration: none;
+                font-size: 14px;
+                border-bottom: 1px dashed #80deea;
+                padding-bottom: 2px;
+                transition: color 0.2s ease, border-color 0.2s ease;
+            }
+            .tw-link:hover{
+                color: #f48fb1;
+                border-color: #f48fb1;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <h1>猫猫的小窝</h1>
+            <p>目前还没有什么写的呢awa</p>
+            <!--和下面一样，我只是一条分割线，作者眼睛要炸了-->
+            <form id="meowForm" style="margin-top: 20px;">
+                <input type="text" id="noteInput" placeholder="这里可以当个小树洞喵"
+                       style="padding: 8px 12px; border: 2px solid #80deea; border-radius: 12px; outline: none;">
+                       <button type="submit" style="padding: 8px 16px; background: #f48fb1; color: white; border: none
+                       ; border-radius: 12px; cursor: pointer;">点这里投给小树洞喵</button>
+            </form>
+            <!--我只是一条分割线，因为作者觉得眼睛要炸了于是把我加上去了喵-->
+            <p id="showNote" style="margin-top: 12px; color: #39c5bb; font-size: 14px;"></p>
+            <script>
+                document.getElementById("meowForm").addEventListener("submit", function(e) {e.preventDefault();
+                    const text = document.getElementById("noteInput").value;
+                    if (text.trim() !== ""){
+                        document.getElementById("showNote").textContent = "小树洞收到了" + text + "喵 ((´｡• ω •｡`))";
+                        document.getElementById("noteInput").value = "";
+                    }
+                })
+            </script>
+            <!--我是作者，我要瞎了，这老VS Code写啥都是蓝的都花眼-->
+              <a href="https://x.com/chi_blazeX" target="_blank" rel="noopener noreferrer" class="tw-link">
+                这里是作者的推特 / X主页喵
+            </a>
+        </div>
+    </body>
+</html>
