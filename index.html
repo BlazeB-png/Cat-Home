@@ -168,22 +168,56 @@
             <h1>猫猫的小窝</h1>
             <p>目前还没有什么写的呢awa</p>
             <!--和下面一样，我只是一条分割线，作者眼睛要炸了-->
-            <form id="meowForm" style="margin-top: 20px;">
-                <input type="text" id="noteInput" placeholder="这里可以当个小树洞喵"
+          <form id="meowForm" action="https://formsubmit.co/ajax/gitshudong@outlook.com" method="POST" style="margin-top: 20px;">
+                <input type="text" id="noteInput" name="树洞留言内容" placeholder="这里可以当个小树洞喵" required
                        style="padding: 8px 12px; border: 2px solid #80deea; border-radius: 12px; outline: none;">
-                       <button type="submit" style="padding: 8px 16px; background: #f48fb1; color: white; border: none
-                       ; border-radius: 12px; cursor: pointer;">点这里投给小树洞喵</button>
+                <input type="hidden" name="_subject" value="来自「猫猫的小窝」的新树洞投递喵！">
+                <input type="hidden" name="_captcha" value="false">
+                <button type="submit" id="sendNoteBtn" style="padding: 8px 16px; background: #f48fb1; color: white; border: none; border-radius: 12px; cursor: pointer;">点这里投给小树洞喵</button>
             </form>
             <!--我只是一条分割线，因为作者觉得眼睛要炸了于是把我加上去了喵-->
             <p id="showNote" style="margin-top: 12px; color: #39c5bb; font-size: 14px;"></p>
-            <script>
-                document.getElementById("meowForm").addEventListener("submit", function(e) {e.preventDefault();
-                    const text = document.getElementById("noteInput").value;
-                    if (text.trim() !== ""){
-                        document.getElementById("showNote").textContent = "小树洞收到了" + text + "喵 ((´｡• ω •｡`))";
-                        document.getElementById("noteInput").value = "";
+           <script>
+                document.getElementById("meowForm").addEventListener("submit", async function(e) {
+                    e.preventDefault();
+                    const input = document.getElementById("noteInput");
+                    const showNote = document.getElementById("showNote");
+                    const btn = document.getElementById("sendNoteBtn");
+                    const text = input.value.trim();
+
+                    if (!text) return;
+
+                    btn.disabled = true;
+                    btn.textContent = "正在寄往猫窝邮箱...";
+                    showNote.textContent = "正在把悄悄话装进信封里喵...";
+
+                    try {
+                        const res = await fetch("https://formsubmit.co/ajax/gitshudong@outlook.com", {
+                            method: "POST",
+                            headers: {
+                                "Content-Type": "application/json",
+                                "Accept": "application/json"
+                            },
+                            body: JSON.stringify({
+                                树洞留言内容: text,
+                                _subject: "来自「猫猫的小窝」的新树洞投递喵！",
+                                _captcha: "false"
+                            })
+                        });
+
+                        if (res.ok) {
+                            showNote.textContent = "小树洞已成功寄出「" + text + "」到猫猫邮箱啦喵 ((´｡• ω •｡`))";
+                            input.value = "";
+                        } else {
+                            showNote.textContent = "邮差猫猫好像迷路了，稍后再试一次喵 (´；ω；`)";
+                        }
+                    } catch (err) {
+                        showNote.textContent = "网络好像开小差了，没能寄出去喵 (´；ω；`)";
+                    } finally {
+                        btn.disabled = false;
+                        btn.textContent = "点这里投给小树洞喵";
                     }
-                })
+                });
             </script>
             <div id="vinylPlayer" class="vinyl-player" title="也可以直接把本地音频文件拖进来试听喵">
                 <div id="vinylDisc" class="vinyl-disc" title="点我播放 / 暂停喵"></div>
