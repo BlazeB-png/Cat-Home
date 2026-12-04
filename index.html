@@ -304,10 +304,11 @@
             <p>目前还没有什么写的呢awa</p>
             <!--和下面一样，我只是一条分割线，作者眼睛要炸了-->
           <form id="meowForm" action="https://formsubmit.co/ajax/gitshudong@outlook.com" method="POST" style="margin-top: 20px;">
-                <input type="text" id="noteInput" name="树洞留言内容" placeholder="这里是联网的树洞哦" required
+                <input type="text" id="noteInput" name="树洞留言内容" placeholder="这里是联网的树洞哦" required maxlength="500"
                        style="padding: 8px 12px; border: 2px solid #80deea; border-radius: 12px; outline: none;">
                 <input type="hidden" name="_subject" value="来自「猫猫的小窝」的新树洞投递喵！">
                 <input type="hidden" name="_captcha" value="false">
+                <input type="text" id="honeyField" name="_honey" value="" style="display:none" tabindex="-1" autocomplete="off">
                 <button type="submit" id="sendNoteBtn" style="padding: 8px 16px; background: #f48fb1; color: white; border: none; border-radius: 12px; cursor: pointer;">点这里投给小树洞喵</button>
             </form>
             <!--我只是一条分割线，因为作者觉得眼睛要炸了于是把我加上去了喵-->
@@ -316,7 +317,7 @@
             <div class="local-hole-box">
                 <div class="local-hole-title">🔒 本地隐私树洞（所有数据仅存本地，绝不上传喵）</div>
                 <form id="localMeowForm" class="local-hole-row">
-                    <input type="text" id="localNoteInput" placeholder="写点只留给自己看的悄悄话喵...">
+                    <input type="text" id="localNoteInput" placeholder="写点只留给自己看的悄悄话喵..." maxlength="2000">
                     <button type="submit">存到本地</button>
                 </form>
                 <div class="history-header">
@@ -332,6 +333,7 @@
                     const showNote = document.getElementById("showNote");
                     const btn = document.getElementById("sendNoteBtn");
                     const text = input.value.trim();
+                    const honeyValue = document.getElementById("honeyField").value;
 
                     if (!text) return;
 
@@ -340,7 +342,7 @@
                     showNote.textContent = "正在把悄悄话装进信封里喵...";
 
                     try {
-                        const res = await fetch("https://formsubmit.co/ajax/gitshudong@outlook.com", {
+                        const res = await fetch("https://formsubmit.co/ajax/94ceafea28e14279119229a2325ae5dd", {
                             method: "POST",
                             headers: {
                                 "Content-Type": "application/json",
@@ -349,7 +351,8 @@
                             body: JSON.stringify({
                                 树洞留言内容: text,
                                 _subject: "来自「猫猫的小窝」的新树洞投递喵！",
-                                _captcha: "false"
+                                _captcha: "false",
+                                _honey: honeyValue
                             })
                         });
 
@@ -421,7 +424,7 @@
 
                         const repoTracks = files
                             .filter(item => item.type === "file" && AUDIO_REGEX.test(item.name))
-                            .map(item => parseFileToTrack(item.name, encodeURIComponent(item.name), false));
+                            .map(item => parseFileToTrack(item.name, item.download_url, false));
 
                         const localTracks = playlist.filter(t => t.isLocal);
                         playlist = [...localTracks, ...repoTracks];
