@@ -42,6 +42,125 @@
                 color: #f48fb1;
                 border-color: #f48fb1;
             }
+            .vinyl-player {
+                margin: 18px auto 6px;
+                padding: 12px 16px;
+                background: linear-gradient(135deg, rgba(255, 238, 245, 0.75), rgba(224, 247, 250, 0.85));
+                border: 2px solid #b2ebf2;
+                border-radius: 16px;
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                text-align: left;
+            }
+            .vinyl-disc {
+                width: 56px;
+                height: 56px;
+                border-radius: 50%;
+                flex-shrink: 0;
+                cursor: pointer;
+                position: relative;
+                background:
+                    radial-gradient(circle at center, #ffffff 0 11px, #39c5bb 11.5px 13px, #222831 13.5px 22px, #f48fb1 22.5px 23.5px, #1c2026 24px 100%);
+                box-shadow: 0 4px 12px rgba(57, 197, 187, 0.28);
+                transition: transform 0.25s ease, box-shadow 0.25s ease;
+                animation: spinVinyl 6s linear infinite;
+                animation-play-state: paused;
+            }
+            .vinyl-disc:hover {
+                transform: scale(1.05);
+            }
+            .vinyl-player {
+                margin: 18px auto 6px;
+                padding: 12px 16px;
+                background: linear-gradient(135deg, rgba(255, 238, 245, 0.75), rgba(224, 247, 250, 0.85));
+                border: 2px solid #b2ebf2;
+                border-radius: 16px;
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                text-align: left;
+                transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+            }
+            .vinyl-player.drag-over {
+                border: 2px dashed #f48fb1;
+                background: linear-gradient(135deg, rgba(255, 224, 238, 0.95), rgba(209, 245, 250, 0.95));
+                transform: scale(1.02);
+            }
+            .vinyl-disc {
+                width: 56px;
+                height: 56px;
+                border-radius: 50%;
+                flex-shrink: 0;
+                cursor: pointer;
+                position: relative;
+                background:
+                    radial-gradient(circle at center, #ffffff 0 11px, #39c5bb 11.5px 13px, #222831 13.5px 22px, #f48fb1 22.5px 23.5px, #1c2026 24px 100%);
+                box-shadow: 0 4px 12px rgba(57, 197, 187, 0.28);
+                transition: transform 0.25s ease, box-shadow 0.25s ease;
+                animation: spinVinyl 6s linear infinite;
+                animation-play-state: paused;
+            }
+            .vinyl-disc:hover {
+                transform: scale(1.05);
+            }
+            .vinyl-disc.playing {
+                animation-play-state: running;
+                box-shadow: 0 0 16px rgba(244, 143, 177, 0.55), 0 0 12px rgba(57, 197, 187, 0.45);
+            }
+            @keyframes spinVinyl {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+            .vinyl-info {
+                flex: 1;
+                min-width: 0;
+            }
+            .vinyl-title {
+                font-size: 14px;
+                font-weight: bold;
+                color: #39c5bb;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .vinyl-artist {
+                font-size: 12px;
+                color: #f48fb1;
+                margin-top: 2px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .vinyl-status {
+                font-size: 11px;
+                color: #888;
+                margin-top: 3px;
+            }
+            .vinyl-controls {
+                display: flex;
+                gap: 6px;
+                flex-shrink: 0;
+            }
+            .vinyl-btn {
+                border: none;
+                border-radius: 10px;
+                padding: 6px 10px;
+                font-size: 12px;
+                cursor: pointer;
+                color: #fff;
+                background: #39c5bb;
+                transition: opacity 0.2s ease, transform 0.15s ease;
+            }
+            .vinyl-btn.prev-btn {
+                background: #f48fb1;
+            }
+            .vinyl-btn:hover {
+                opacity: 0.9;
+            }
+            .vinyl-btn:active {
+                transform: scale(0.95);
+            }
         </style>
     </head>
     <body>
@@ -65,6 +184,167 @@
                         document.getElementById("noteInput").value = "";
                     }
                 })
+            </script>
+            <div id="vinylPlayer" class="vinyl-player" title="也可以直接把本地音频文件拖进来试听喵">
+                <div id="vinylDisc" class="vinyl-disc" title="点我播放 / 暂停喵"></div>
+                <div class="vinyl-info">
+                    <div id="trackTitle" class="vinyl-title">正在扫描小窝曲库...</div>
+                    <div id="trackArtist" class="vinyl-artist">支持拖入本地音频临时试听喵</div>
+                    <div id="trackStatus" class="vinyl-status">请稍候喵</div>
+                </div>
+                <div class="vinyl-controls">
+                    <button type="button" id="togglePlayBtn" class="vinyl-btn">播放</button>
+                    <button type="button" id="nextTrackBtn" class="vinyl-btn prev-btn">切歌</button>
+                </div>
+            </div>
+            <audio id="bgAudio" preload="metadata"></audio>
+            <script>
+                const GITHUB_USER = "BlazeB-png";
+                const GITHUB_REPO = "Cat-Home";
+                const MUSIC_FOLDER = "";
+                const AUDIO_REGEX = /\.(mp3|flac|wav|ogg|m4a)$/i;
+
+                let playlist = [];
+                let currentIndex = 0;
+
+                const playerBox = document.getElementById("vinylPlayer");
+                const audio = document.getElementById("bgAudio");
+                const disc = document.getElementById("vinylDisc");
+                const titleEl = document.getElementById("trackTitle");
+                const artistEl = document.getElementById("trackArtist");
+                const statusEl = document.getElementById("trackStatus");
+                const toggleBtn = document.getElementById("togglePlayBtn");
+                const nextBtn = document.getElementById("nextTrackBtn");
+
+                function parseFileToTrack(fileName, src, isLocal = false) {
+                    const cleanName = fileName.replace(AUDIO_REGEX, "");
+                    const parts = cleanName.split(/\s*-\s*/);
+                    const ext = (fileName.split(".").pop() || "AUDIO").toUpperCase();
+                    return {
+                        title: parts[0] || cleanName,
+                        artist: isLocal
+                            ? `${parts[1] || "本地试听"} ，仅当前页面`
+                            : (parts[1] || `小窝曲库 (${ext})`),
+                        src,
+                        isLocal
+                    };
+                }
+
+                async function fetchRepoMusic() {
+                    const apiUrl = `https://api.github.com/repos/${GITHUB_USER}/${GITHUB_REPO}/contents/${MUSIC_FOLDER}`;
+                    try {
+                        const res = await fetch(apiUrl);
+                        if (!res.ok) throw new Error("仓库读取失败");
+                        const files = await res.json();
+
+                        const repoTracks = files
+                            .filter(item => item.type === "file" && AUDIO_REGEX.test(item.name))
+                            .map(item => parseFileToTrack(item.name, encodeURIComponent(item.name), false));
+
+                        const localTracks = playlist.filter(t => t.isLocal);
+                        playlist = [...localTracks, ...repoTracks];
+
+                        if (playlist.length === 0) {
+                            titleEl.textContent = "曲库还是空的喵";
+                            artistEl.textContent = "拖音频进来试听 或 传 .mp3 到仓库";
+                            statusEl.textContent = "等待投喂音乐中 (´｡• ω •｡`)";
+                            return;
+                        }
+
+                        loadTrack(0, false);
+                    } catch (err) {
+                        if (playlist.length === 0) {
+                            titleEl.textContent = "曲库加载有点慢喵";
+                            artistEl.textContent = "也可直接拖入本地音频试听喵";
+                            statusEl.textContent = "刷新或拖入文件试试喵";
+                        }
+                    }
+                }
+
+                function loadTrack(index, autoPlay = false) {
+                    if (playlist.length === 0) return;
+                    currentIndex = (index + playlist.length) % playlist.length;
+                    const track = playlist[currentIndex];
+                    titleEl.textContent = track.title;
+                    artistEl.textContent = track.artist;
+                    audio.src = track.src;
+                    statusEl.textContent = `共 ${playlist.length} 首，点黑胶播放喵`;
+                    if (autoPlay) {
+                        playTrack();
+                    }
+                }
+
+                function playTrack() {
+                    if (playlist.length === 0) return;
+                    audio.play().then(() => {
+                        disc.classList.add("playing");
+                        toggleBtn.textContent = "暂停";
+                        statusEl.textContent = `正在播放 (${currentIndex + 1}/${playlist.length}) ♪`;
+                    }).catch(() => {
+                        disc.classList.remove("playing");
+                        toggleBtn.textContent = "播放";
+                        statusEl.textContent = "音频无法播放，换个文件试试喵";
+                    });
+                }
+
+                function pauseTrack() {
+                    audio.pause();
+                    disc.classList.remove("playing");
+                    toggleBtn.textContent = "播放";
+                    statusEl.textContent = "已暂停喵";
+                }
+
+                function togglePlay() {
+                    if (playlist.length === 0) return;
+                    if (audio.paused) {
+                        playTrack();
+                    } else {
+                        pauseTrack();
+                    }
+                }
+
+                ["dragenter", "dragover"].forEach(eventName => {
+                    playerBox.addEventListener(eventName, (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        playerBox.classList.add("drag-over");
+                        statusEl.textContent = "松手就把歌放进小窝啦喵 ♪";
+                    });
+                });
+
+                ["dragleave", "drop"].forEach(eventName => {
+                    playerBox.addEventListener(eventName, (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        if (eventName === "dragleave" && playerBox.contains(e.relatedTarget)) return;
+                        playerBox.classList.remove("drag-over");
+                    });
+                });
+
+                playerBox.addEventListener("drop", (e) => {
+                    const droppedFiles = Array.from(e.dataTransfer?.files || [])
+                        .filter(file => AUDIO_REGEX.test(file.name) || file.type.startsWith("audio/"));
+
+                    if (droppedFiles.length === 0) {
+                        statusEl.textContent = "这个不是音频文件哦，换个 mp3/flac/ogg 试试喵";
+                        return;
+                    }
+
+                    const newTracks = droppedFiles.map(file =>
+                        parseFileToTrack(file.name, URL.createObjectURL(file), true)
+                    );
+
+                    const insertIndex = playlist.length;
+                    playlist.push(...newTracks);
+                    loadTrack(insertIndex, true);
+                });
+
+                disc.addEventListener("click", togglePlay);
+                toggleBtn.addEventListener("click", togglePlay);
+                nextBtn.addEventListener("click", () => loadTrack(currentIndex + 1, !audio.paused));
+                audio.addEventListener("ended", () => loadTrack(currentIndex + 1, true));
+
+                fetchRepoMusic();
             </script>
             <!--我是作者，我要瞎了，这老VS Code写啥都是蓝的都花眼-->
               <a href="https://x.com/chi_blazeX" target="_blank" rel="noopener noreferrer" class="tw-link">
