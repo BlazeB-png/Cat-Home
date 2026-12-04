@@ -287,6 +287,7 @@
                 margin-top: 2px;
             }
         </style>
+        <!--上面的是style-->
     </head>
     <body>
         <!--免责声明弹窗-->
@@ -528,7 +529,7 @@
                 fetchRepoMusic();
             </script>
             <script>
-            // 1. 免责声明弹窗控制（同意一次后当前浏览器不再重复打扰喵）
+            // 免责声明弹窗控制
             const disclaimerModal = document.getElementById("disclaimerModal");
             const agreeBtn = document.getElementById("agreeDisclaimerBtn");
             if (localStorage.getItem("cat_home_disclaimer_agreed") === "true") {
@@ -539,7 +540,7 @@
                 disclaimerModal.classList.add("hidden");
             });
 
-            // 2. 本地隐私树洞 & 历史记录逻辑（纯前端 localStorage，零网络请求喵）
+            // 本地隐私树洞 ， 历史记录逻辑
             const STORAGE_KEY = "cat_home_local_notes";
             const localForm = document.getElementById("localMeowForm");
             const localInput = document.getElementById("localNoteInput");
