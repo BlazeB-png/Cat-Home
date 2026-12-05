@@ -2,6 +2,7 @@
 <html lang="zh-CN">
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>小猫窝</title>
         <style>
             body {
@@ -9,28 +10,34 @@
                 display: flex;
                 justify-content: center;
                 align-items: center;
-                height: 100vh;
+                min-height: 100vh;
                 margin: 0;
+                padding: 20px 12px;
+                box-sizing: border-box;
                 font-family: "Microsoft YaHei", sans-serif;
             }
-            .card  {
+            .card {
                 background-color: #ffffff;
                 border: 3px solid #80deea;
                 border-radius: 20px;
-                padding: 10px 40px;
+                padding: 20px 28px;
+                width: 100%;
+                max-width: 640px;
+                box-sizing: border-box;
                 text-align: center;
                 box-shadow: 0 8px 20px rgba(128, 222, 234, 0.25);
-            
             }
-            h1{
+            h1 {
                 color: #39c5bb;
-                margin-bottom: 10px;
+                margin: 0 0 8px;
             }
-            p{
+            p {
                 color: #f48fb1;
                 font-size: 16px;
             }
             .tw-link {
+                display: inline-block;
+                margin-top: 12px;
                 color: #39c5bb;
                 text-decoration: none;
                 font-size: 14px;
@@ -38,37 +45,9 @@
                 padding-bottom: 2px;
                 transition: color 0.2s ease, border-color 0.2s ease;
             }
-            .tw-link:hover{
+            .tw-link:hover {
                 color: #f48fb1;
                 border-color: #f48fb1;
-            }
-            .vinyl-player {
-                margin: 18px auto 6px;
-                padding: 12px 16px;
-                background: linear-gradient(135deg, rgba(255, 238, 245, 0.75), rgba(224, 247, 250, 0.85));
-                border: 2px solid #b2ebf2;
-                border-radius: 16px;
-                display: flex;
-                align-items: center;
-                gap: 14px;
-                text-align: left;
-            }
-            .vinyl-disc {
-                width: 56px;
-                height: 56px;
-                border-radius: 50%;
-                flex-shrink: 0;
-                cursor: pointer;
-                position: relative;
-                background:
-                    radial-gradient(circle at center, #ffffff 0 11px, #39c5bb 11.5px 13px, #222831 13.5px 22px, #f48fb1 22.5px 23.5px, #1c2026 24px 100%);
-                box-shadow: 0 4px 12px rgba(57, 197, 187, 0.28);
-                transition: transform 0.25s ease, box-shadow 0.25s ease;
-                animation: spinVinyl 6s linear infinite;
-                animation-play-state: paused;
-            }
-            .vinyl-disc:hover {
-                transform: scale(1.05);
             }
             .vinyl-player {
                 margin: 18px auto 6px;
@@ -208,7 +187,6 @@
                 font-weight: bold;
                 cursor: pointer;
             }
-
             .local-hole-box {
                 margin-top: 16px;
                 padding: 12px 14px;
@@ -291,24 +269,21 @@
                 border: 2px solid #ffb6c1;
                 border-radius: 16px;
                 padding: 20px;
-                margin: 20px auto;
+                margin: 18px auto;
                 max-width: 600px;
                 text-align: center;
                 box-shadow: 0 6px 16px rgba(135, 206, 250, 0.25);
-                }
-
-                .test-card h3 {
+            }
+            .test-card h3 {
                 margin-top: 0;
                 color: #ff7eb3;
-                }
-
-                .test-card p {
+            }
+            .test-card p {
                 color: #555;
                 font-size: 14px;
                 line-height: 1.6;
-                }
-
-                .test-jump-btn {
+            }
+            .test-jump-btn {
                 display: inline-block;
                 margin-top: 10px;
                 padding: 10px 24px;
@@ -318,14 +293,104 @@
                 border-radius: 25px;
                 font-weight: bold;
                 transition: transform 0.2s ease, box-shadow 0.2s ease;
-                }
-
-                .test-jump-btn:hover {
+            }
+            .test-jump-btn:hover {
                 transform: translateY(-2px);
                 box-shadow: 0 4px 12px rgba(255, 154, 158, 0.4);
-                }
+            }
+
+            /* 每日人品测试卡片（0-100 随机评分，每天一次） */
+            .cat-luck-card {
+                background: rgba(255, 255, 255, 0.92);
+                border: 2px solid #f8bbd0;
+                border-radius: 16px;
+                padding: 18px 16px;
+                margin: 16px auto;
+                max-width: 600px;
+                text-align: center;
+                box-shadow: 0 8px 24px -16px rgba(244, 143, 177, 0.45);
+            }
+            .cat-luck-title {
+                font-size: 16px;
+                font-weight: 700;
+                color: #e57399;
+                margin: 0 0 8px;
+            }
+            .cat-luck-desc {
+                font-size: 13px;
+                color: #6b6475;
+                margin: 0 0 14px;
+                line-height: 1.6;
+            }
+            .cat-luck-result {
+                display: none;
+                background: linear-gradient(135deg, #fff5f9 0%, #f0fcfe 100%);
+                border: 1.5px dashed #b2ebf2;
+                border-radius: 14px;
+                padding: 12px 14px;
+                margin-bottom: 14px;
+            }
+            .cat-luck-result.is-show {
+                display: block;
+            }
+            .cat-luck-score-row {
+                display: flex;
+                align-items: baseline;
+                justify-content: center;
+                gap: 6px;
+                margin-bottom: 6px;
+            }
+            .cat-luck-score {
+                font-size: 32px;
+                font-weight: 800;
+                background: linear-gradient(90deg, #39c5bb, #f48fb1);
+                -webkit-background-clip: text;
+                color: transparent;
+                line-height: 1.1;
+            }
+            .cat-luck-unit {
+                font-size: 13px;
+                font-weight: 700;
+                color: #8c8496;
+            }
+            .cat-luck-tag {
+                display: inline-block;
+                font-size: 12px;
+                font-weight: 700;
+                color: #c9567f;
+                background: #ffe4ef;
+                padding: 2px 10px;
+                border-radius: 999px;
+                margin-bottom: 6px;
+            }
+            .cat-luck-comment {
+                font-size: 13px;
+                color: #4a4452;
+                margin: 0;
+                line-height: 1.5;
+            }
+            .cat-luck-btn {
+                border: none;
+                border-radius: 999px;
+                padding: 10px 24px;
+                font-size: 14px;
+                font-weight: 700;
+                color: #ffffff;
+                background: linear-gradient(90deg, #f48fb1 0%, #80deea 100%);
+                box-shadow: 0 6px 16px -8px rgba(244, 143, 177, 0.8);
+                cursor: pointer;
+                transition: transform 0.15s ease, opacity 0.15s ease;
+            }
+            .cat-luck-btn:active {
+                transform: scale(0.96);
+            }
+            .cat-luck-btn:disabled {
+                background: #e6e2eb;
+                color: #938c9c;
+                box-shadow: none;
+                cursor: not-allowed;
+            }
         </style>
-        <!--上面的是style-->
     </head>
     <body>
         <!--免责声明弹窗-->
@@ -337,11 +402,12 @@
                 <button type="button" id="agreeDisclaimerBtn" class="modal-agree-btn">我知道啦，进入猫窝喵 (｡•̀ᴗ-)✧</button>
             </div>
         </div>
+
         <div class="card">
             <h1>猫猫的小窝</h1>
             <p>目前还没有什么写的呢awa</p>
-            <!--和下面一样，我只是一条分割线，作者眼睛要炸了-->
-          <form id="meowForm" action="https://formsubmit.co/ajax/gitshudong@outlook.com" method="POST" style="margin-top: 20px;">
+
+            <form id="meowForm" action="https://formsubmit.co/ajax/gitshudong@outlook.com" method="POST" style="margin-top: 20px;">
                 <input type="text" id="noteInput" name="树洞留言内容" placeholder="这里是联网的树洞哦" required maxlength="500"
                        style="padding: 8px 12px; border: 2px solid #80deea; border-radius: 12px; outline: none;">
                 <input type="hidden" name="_subject" value="来自「猫猫的小窝」的新树洞投递喵！">
@@ -349,8 +415,8 @@
                 <input type="text" id="honeyField" name="_honey" value="" style="display:none" tabindex="-1" autocomplete="off">
                 <button type="submit" id="sendNoteBtn" style="padding: 8px 16px; background: #f48fb1; color: white; border: none; border-radius: 12px; cursor: pointer;">点这里投给小树洞喵</button>
             </form>
-            <!--我只是一条分割线，因为作者觉得眼睛要炸了于是把我加上去了喵-->
             <p id="showNote" style="margin-top: 12px; color: #39c5bb; font-size: 14px;"></p>
+
             <!--本地隐私树洞和历史记录开始-->
             <div class="local-hole-box">
                 <div class="local-hole-title">🔒 本地隐私树洞（所有数据仅存本地，绝不上传喵）</div>
@@ -364,12 +430,43 @@
                 </div>
                 <ul id="historyList" class="history-list"></ul>
             </div>
-                <div class="test-card">
-                    <h3>🌸 猫猫的小测试屋</h3>
-                    <p>想测测自己的属性倾向吗？点下面就可以直接传送过去啦，纯本地运行、不会上传任何隐私结果哦喵~</p>
-                    <a href="mtf-test.html" class="test-jump-btn">✨ 进入 MtF 小测试</a>
+
+            <!--每日人品测试卡片（每天一次，0-100 随机评分）-->
+            <section class="cat-luck-card" id="catLuckCard">
+                <h3 class="cat-luck-title">🍀 每日猫猫人品测试</h3>
+                <p class="cat-luck-desc" id="catLuckSub">每天只能抽一次哦（0~100 分），看看今天手气怎么样喵~</p>
+                <div class="cat-luck-result" id="catLuckResult">
+                    <div class="cat-luck-score-row">
+                        <span class="cat-luck-score" id="catLuckScore">--</span>
+                        <span class="cat-luck-unit">/ 100 分</span>
                     </div>
-           <script>
+                    <div class="cat-luck-tag" id="catLuckTag">待抽取</div>
+                    <p class="cat-luck-comment" id="catLuckComment"></p>
+                </div>
+                <button type="button" class="cat-luck-btn" id="catLuckBtn">✨ 抽今日人品喵</button>
+            </section>
+
+            <div class="test-card">
+                <h3>🌸 猫猫的小测试屋</h3>
+                <p>想测测自己的属性倾向吗？点下面就可以直接传送过去啦，纯本地运行、不会上传任何隐私结果哦喵~</p>
+                <a href="mtf-test.html" class="test-jump-btn">✨ 进入 MtF 小测试</a>
+            </div>
+
+            <div id="vinylPlayer" class="vinyl-player" title="也可以直接把本地音频文件拖进来试听喵">
+                <div id="vinylDisc" class="vinyl-disc" title="点我播放 / 暂停喵"></div>
+                <div class="vinyl-info">
+                    <div id="trackTitle" class="vinyl-title">正在扫描小窝曲库...</div>
+                    <div id="trackArtist" class="vinyl-artist">支持拖入本地音频临时试听喵</div>
+                    <div id="trackStatus" class="vinyl-status">请稍候喵</div>
+                </div>
+                <div class="vinyl-controls">
+                    <button type="button" id="togglePlayBtn" class="vinyl-btn">播放</button>
+                    <button type="button" id="nextTrackBtn" class="vinyl-btn prev-btn">切歌</button>
+                </div>
+            </div>
+            <audio id="bgAudio" preload="metadata"></audio>
+
+            <script>
                 document.getElementById("meowForm").addEventListener("submit", async function(e) {
                     e.preventDefault();
                     const input = document.getElementById("noteInput");
@@ -413,19 +510,65 @@
                     }
                 });
             </script>
-            <div id="vinylPlayer" class="vinyl-player" title="也可以直接把本地音频文件拖进来试听喵">
-                <div id="vinylDisc" class="vinyl-disc" title="点我播放 / 暂停喵"></div>
-                <div class="vinyl-info">
-                    <div id="trackTitle" class="vinyl-title">正在扫描小窝曲库...</div>
-                    <div id="trackArtist" class="vinyl-artist">支持拖入本地音频临时试听喵</div>
-                    <div id="trackStatus" class="vinyl-status">请稍候喵</div>
-                </div>
-                <div class="vinyl-controls">
-                    <button type="button" id="togglePlayBtn" class="vinyl-btn">播放</button>
-                    <button type="button" id="nextTrackBtn" class="vinyl-btn prev-btn">切歌</button>
-                </div>
-            </div>
-            <audio id="bgAudio" preload="metadata"></audio>
+
+            <script>
+                (function () {
+                    const LUCK_KEY = "cat_nest_daily_luck_v1";
+
+                    function getTodayKey() {
+                        const d = new Date();
+                        const y = d.getFullYear();
+                        const m = String(d.getMonth() + 1).padStart(2, "0");
+                        const day = String(d.getDate()).padStart(2, "0");
+                        return `${y}-${m}-${day}`;
+                    }
+
+                    function getRankInfo(score) {
+                        if (score === 100) return { tag: "👑 满分猫神降临", text: "100 分满格！今天简直是天选之猫，干啥都顺到飞起喵！" };
+                        if (score >= 85) return { tag: "🌟 超绝大吉喵", text: "手气好到发光！写代码不报错，出门还能遇到开心小事喵~" };
+                        if (score >= 65) return { tag: "🌸 甜甜小吉喵", text: "稳稳当当的好运气，适合做点自己喜欢的小事喵！" };
+                        if (score >= 40) return { tag: "🐟 摸鱼平平喵", text: "不好不坏的一天，适合放慢节奏、吃点好吃的犒劳自己喵~" };
+                        if (score >= 15) return { tag: "🙀 略微炸毛喵", text: "今天有点小背哦，改代码记得多备份，早点休息避避风头喵！" };
+                        return { tag: "💥 史诗级非酋喵", text: "这都能抽到超低分，某种意义上也是万里挑一的欧皇了喵（抱抱）！" };
+                    }
+
+                    const btn = document.getElementById("catLuckBtn");
+                    const sub = document.getElementById("catLuckSub");
+                    const resultBox = document.getElementById("catLuckResult");
+                    const scoreEl = document.getElementById("catLuckScore");
+                    const tagEl = document.getElementById("catLuckTag");
+                    const commentEl = document.getElementById("catLuckComment");
+
+                    function renderLuck(score, todayStr) {
+                        const info = getRankInfo(score);
+                        scoreEl.textContent = score;
+                        tagEl.textContent = info.tag;
+                        commentEl.textContent = info.text;
+                        resultBox.classList.add("is-show");
+                        sub.textContent = `${todayStr} 的人品已锁定，明天 0 点再来喵~`;
+                        btn.textContent = "今天已经抽过啦喵";
+                        btn.disabled = true;
+                    }
+
+                    const today = getTodayKey();
+                    try {
+                        const saved = JSON.parse(localStorage.getItem(LUCK_KEY) || "null");
+                        if (saved && saved.date === today && typeof saved.score === "number") {
+                            renderLuck(saved.score, today);
+                        }
+                    } catch (e) {}
+
+                    btn.addEventListener("click", function () {
+                        const currentToday = getTodayKey();
+                        const score = Math.floor(Math.random() * 101);
+                        try {
+                            localStorage.setItem(LUCK_KEY, JSON.stringify({ date: currentToday, score }));
+                        } catch (e) {}
+                        renderLuck(score, currentToday);
+                    });
+                })();
+            </script>
+
             <script>
                 const GITHUB_USER = "BlazeB-png";
                 const GITHUB_REPO = "Cat-Home";
@@ -474,7 +617,7 @@
 
                         if (playlist.length === 0) {
                             titleEl.textContent = "曲库还是空的喵";
-                            artistEl.textContent = "拖音频到此处试听 或 传 .mp3 到仓库";
+                            artistEl.textContent = "拖音频进来试听 或 传 .mp3 到仓库";
                             statusEl.textContent = "等待投喂音乐中 (´｡• ω •｡`)";
                             return;
                         }
@@ -574,79 +717,78 @@
 
                 fetchRepoMusic();
             </script>
+
             <script>
-            // 免责声明弹窗控制
-            const disclaimerModal = document.getElementById("disclaimerModal");
-            const agreeBtn = document.getElementById("agreeDisclaimerBtn");
-            if (localStorage.getItem("cat_home_disclaimer_agreed") === "true") {
-                disclaimerModal.classList.add("hidden");
-            }
-            agreeBtn.addEventListener("click", () => {
-                localStorage.setItem("cat_home_disclaimer_agreed", "true");
-                disclaimerModal.classList.add("hidden");
-            });
-
-            // 本地隐私树洞 ， 历史记录逻辑
-            const STORAGE_KEY = "cat_home_local_notes";
-            const localForm = document.getElementById("localMeowForm");
-            const localInput = document.getElementById("localNoteInput");
-            const historyList = document.getElementById("historyList");
-            const clearHistoryBtn = document.getElementById("clearHistoryBtn");
-
-            function getLocalNotes() {
-                try {
-                    return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-                } catch {
-                    return [];
+                const disclaimerModal = document.getElementById("disclaimerModal");
+                const agreeBtn = document.getElementById("agreeDisclaimerBtn");
+                if (localStorage.getItem("cat_home_disclaimer_agreed") === "true") {
+                    disclaimerModal.classList.add("hidden");
                 }
-            }
-
-            function renderHistory() {
-                const notes = getLocalNotes();
-                historyList.innerHTML = "";
-                if (notes.length === 0) {
-                    const emptyLi = document.createElement("li");
-                    emptyLi.style.color = "#aaa";
-                    emptyLi.textContent = "还没有本地留言记录喵，写一条试试吧~";
-                    historyList.appendChild(emptyLi);
-                    return;
-                }
-                notes.forEach(item => {
-                    const li = document.createElement("li");
-                    li.textContent = item.text;
-                    const timeSpan = document.createElement("span");
-                    timeSpan.className = "history-time";
-                    timeSpan.textContent = item.time;
-                    li.appendChild(timeSpan);
-                    historyList.appendChild(li);
+                agreeBtn.addEventListener("click", () => {
+                    localStorage.setItem("cat_home_disclaimer_agreed", "true");
+                    disclaimerModal.classList.add("hidden");
                 });
-            }
 
-            localForm.addEventListener("submit", (e) => {
-                e.preventDefault();
-                const text = localInput.value.trim();
-                if (!text) return;
+                const STORAGE_KEY = "cat_home_local_notes";
+                const localForm = document.getElementById("localMeowForm");
+                const localInput = document.getElementById("localNoteInput");
+                const historyList = document.getElementById("historyList");
+                const clearHistoryBtn = document.getElementById("clearHistoryBtn");
 
-                const notes = getLocalNotes();
-                const now = new Date().toLocaleString("zh-CN", { hour12: false });
-                notes.unshift({ text, time: now });
-                localStorage.setItem(STORAGE_KEY, JSON.stringify(notes));
-
-                localInput.value = "";
-                renderHistory();
-            });
-
-            clearHistoryBtn.addEventListener("click", () => {
-                if (confirm("确定要清空所有本地树洞历史记录吗喵？清空后无法恢复哦~")) {
-                    localStorage.removeItem(STORAGE_KEY);
-                    renderHistory();
+                function getLocalNotes() {
+                    try {
+                        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+                    } catch {
+                        return [];
+                    }
                 }
-            });
 
-            renderHistory();
-        </script>
-            <!--我是作者，我要瞎了，这老VS Code写啥都是蓝的都花眼-->
-              <a href="https://x.com/chi_blazeX" target="_blank" rel="noopener noreferrer" class="tw-link">
+                function renderHistory() {
+                    const notes = getLocalNotes();
+                    historyList.innerHTML = "";
+                    if (notes.length === 0) {
+                        const emptyLi = document.createElement("li");
+                        emptyLi.style.color = "#aaa";
+                        emptyLi.textContent = "还没有本地留言记录喵，写一条试试吧~";
+                        historyList.appendChild(emptyLi);
+                        return;
+                    }
+                    notes.forEach(item => {
+                        const li = document.createElement("li");
+                        li.textContent = item.text;
+                        const timeSpan = document.createElement("span");
+                        timeSpan.className = "history-time";
+                        timeSpan.textContent = item.time;
+                        li.appendChild(timeSpan);
+                        historyList.appendChild(li);
+                    });
+                }
+
+                localForm.addEventListener("submit", (e) => {
+                    e.preventDefault();
+                    const text = localInput.value.trim();
+                    if (!text) return;
+
+                    const notes = getLocalNotes();
+                    const now = new Date().toLocaleString("zh-CN", { hour12: false });
+                    notes.unshift({ text, time: now });
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(notes));
+
+                    localInput.value = "";
+                    renderHistory();
+                });
+
+                clearHistoryBtn.addEventListener("click", () => {
+                    if (confirm("确定要清空所有本地树洞历史记录吗喵？清空后无法恢复哦~")) {
+                        localStorage.removeItem(STORAGE_KEY);
+                        renderHistory();
+                    }
+                });
+
+                renderHistory();
+            </script>
+
+            <a href="https://x.com/chi_blazeX" target="_blank" rel="noopener noreferrer" class="tw-link">
                 这里是作者的推特 / X主页喵
             </a>
         </div>
