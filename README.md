@@ -16,7 +16,7 @@
 
 **特别鸣谢：Gemini，一部分内容由哈基米编写**
 
-*注：DeepSeek帮助我修复了安全问题也顺便感谢一下*
+*注：DeepSeek帮助我修复了安全问题和出了猫窝小测试的题目也顺便感谢一下*
 
 ## 猫窝小地址：
 **https://cyneko-png.github.io/Cat-Home**
