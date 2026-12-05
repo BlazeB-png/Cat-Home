@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0a0b14">
-  <meta name="description" content="栀子 · MtF 性别倾向测试：50 道题、每次重新洗牌，从身份认同、身体感受、社会角色、过渡意愿与内在阻力五个维度，给出一份诚实的自我侧写。">
-  <meta name="color-scheme" content="dark">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230d0e18'/%3E%3Ccircle cx='32' cy='32' r='19' fill='%23f3eef8' fill-opacity='.92'/%3E%3Cpath d='M32 15c7 6 10 11 10 17a10 10 0 0 1-20 0c0-6 3-11 10-17Z' fill='%23f7b8d4' fill-opacity='.85'/%3E%3C/svg%3E">
-  <title>栀子 · MtF 性别倾向测试</title>
+  <meta name="theme-color" content="#ffeef5">
+  <meta name="description" content="猫窝测试 · MtF 性别倾向测试：50 道题、每次重新洗牌，从身份认同、身体感受、社会角色、过渡意愿与内在阻力五个维度，给出一份诚实的自我侧写。">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23ffeef5'/%3E%3Ccircle cx='32' cy='32' r='19' fill='%23f3eef8' fill-opacity='.92'/%3E%3Cpath d='M32 15c7 6 10 11 10 17a10 10 0 0 1-20 0c0-6 3-11 10-17Z' fill='%23f48fb1' fill-opacity='.85'/%3E%3C/svg%3E">
+  <title>猫窝测试 · MtF 性别倾向测试</title>
   <style>
 /* ============================================================
    鏍€瀛?路 MtF 鎬у埆鍊惧悜娴嬭瘯
@@ -16,37 +16,37 @@
    ============================================================ */
 
 :root {
-  --ink: #f3f0f7;
-  --ink-soft: #cfcada;
-  --ink-mute: #9c96ad;
-  --ink-faint: #6e6980;
+  --ink: #3a3540;
+  --ink-soft: #4f4a57;
+  --ink-mute: #6f6879;
+  --ink-faint: #958ea0;
 
-  --bg: #08090f;
-  --bg-2: #0d0f19;
-  --panel: rgba(255, 255, 255, 0.045);
-  --panel-2: rgba(255, 255, 255, 0.07);
-  --line: rgba(255, 255, 255, 0.1);
-  --line-soft: rgba(255, 255, 255, 0.06);
+  --bg: #fdf4f8;
+  --bg-2: #e7fbfd;
+  --panel: rgba(255, 255, 255, 0.8);
+  --panel-2: rgba(255, 255, 255, 0.95);
+  --line: #b2ebf2;
+  --line-soft: #d5f2f7;
 
-  --blue: #6fc9f2;
-  --blue-soft: #a9e6ff;
-  --pink: #f6a7c8;
-  --pink-soft: #ffd0e2;
-  --violet: #b9a7ff;
-  --gold: #f2cf8e;
-  --danger: #ff8f9e;
+  --blue: #39c5bb;
+  --blue-soft: #8fe3dc;
+  --pink: #f48fb1;
+  --pink-soft: #ffc4dc;
+  --violet: #cbb8f0;
+  --gold: #c8902f;
+  --danger: #ff7f92;
 
   --accent: var(--pink);
   --accent-2: var(--blue);
 
-  --radius-lg: 30px;
+  --radius-lg: 26px;
   --radius: 20px;
-  --radius-sm: 13px;
+  --radius-sm: 14px;
 
-  --font-serif: "Iowan Old Style", "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", Georgia, serif;
-  --font-sans: "Inter", -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --font-sans: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Segoe UI", system-ui, sans-serif;
 
-  --shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.9);
+  --shadow: 0 18px 44px -30px rgba(57, 197, 187, 0.45);
   --ease: cubic-bezier(0.22, 0.68, 0.36, 1);
 }
 
@@ -59,7 +59,7 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--bg);
+  background: linear-gradient(135deg, #ffe1ee 0%, #f4fdfe 46%, #d3f3f8 100%) fixed;
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 16px;
@@ -80,18 +80,18 @@ kbd {
   font-family: var(--font-sans);
   font-size: 0.78em;
   padding: 0.12em 0.42em;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-bottom-width: 2px;
   border-radius: 6px;
   color: var(--ink-soft);
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(224, 247, 250, 0.85);
 }
 em { font-style: normal; }
 
-::selection { background: rgba(246, 167, 200, 0.32); color: #fff; }
+::selection { background: rgba(244, 143, 177, 0.26); color: #4a2b3a; }
 
 :focus-visible {
-  outline: 2px solid var(--pink-soft);
+  outline: 2px solid var(--pink);
   outline-offset: 3px;
   border-radius: 8px;
 }
@@ -104,7 +104,7 @@ em { font-style: normal; }
   padding: 10px 16px;
   border-radius: 10px;
   background: var(--pink);
-  color: #14101a;
+  color: #ffffff;
   font-weight: 700;
   transition: top 0.2s var(--ease);
 }
@@ -125,10 +125,10 @@ em { font-style: normal; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(120% 90% at 12% 0%, rgba(111, 201, 242, 0.16), transparent 60%),
-    radial-gradient(100% 80% at 88% 12%, rgba(246, 167, 200, 0.14), transparent 62%),
-    radial-gradient(120% 120% at 50% 110%, rgba(185, 167, 255, 0.1), transparent 65%),
-    linear-gradient(180deg, #090a12 0%, #0b0c16 45%, #08090f 100%);
+    radial-gradient(120% 90% at 8% 0%, rgba(128, 222, 234, 0.8), transparent 60%),
+    radial-gradient(100% 80% at 92% 10%, rgba(255, 214, 231, 0.9), transparent 62%),
+    radial-gradient(120% 120% at 50% 112%, rgba(255, 183, 213, 0.45), transparent 66%),
+    linear-gradient(155deg, #ffe1ee 0%, #f6feff 46%, #d3f3f8 100%);
 }
 .orb {
   position: absolute;
@@ -146,10 +146,10 @@ em { font-style: normal; }
 .ambient__grid {
   position: absolute;
   inset: 0;
-  opacity: 0.16;
+  opacity: 0.45;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    linear-gradient(rgba(57, 197, 187, 0.13) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(57, 197, 187, 0.13) 1px, transparent 1px);
   background-size: 76px 76px;
   mask-image: radial-gradient(80% 60% at 50% 20%, #000 20%, transparent 75%);
   -webkit-mask-image: radial-gradient(80% 60% at 50% 20%, #000 20%, transparent 75%);
@@ -157,14 +157,14 @@ em { font-style: normal; }
 .ambient__grain {
   position: absolute;
   inset: -50%;
-  opacity: 0.16;
+  opacity: 0.08;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
   animation: grain 6s steps(6) infinite;
 }
 .ambient__vignette {
   position: absolute;
   inset: 0;
-  background: radial-gradient(120% 90% at 50% 40%, transparent 40%, rgba(0, 0, 0, 0.55) 100%);
+  background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(255, 255, 255, 0.28) 100%);
 }
 
 @keyframes drift {
@@ -189,11 +189,11 @@ em { font-style: normal; }
   pointer-events: none;
 }
 .ribbon i { flex: 1; }
-.ribbon i:nth-child(1) { background: linear-gradient(90deg, #3fa9f5, #6fc9f2); }
+.ribbon i:nth-child(1) { background: linear-gradient(90deg, #39c5bb, #80deea); }
 .ribbon i:nth-child(2) { background: #f7b8d4; }
-.ribbon i:nth-child(3) { background: #fdf6f9; }
+.ribbon i:nth-child(3) { background: #ffffff; }
 .ribbon i:nth-child(4) { background: #f7b8d4; }
-.ribbon i:nth-child(5) { background: linear-gradient(90deg, #6fc9f2, #3fa9f5); }
+.ribbon i:nth-child(5) { background: linear-gradient(90deg, #80deea, #39c5bb); }
 
 /* ------------------------------------------------------------
    Layout primitives
@@ -263,30 +263,30 @@ em { font-style: normal; }
 .btn__meta { font-size: 12px; color: var(--ink-mute); font-weight: 500; }
 
 .btn--primary {
-  background: linear-gradient(115deg, var(--blue-soft), #fdf6f9 46%, var(--pink-soft));
-  color: #171020;
-  box-shadow: 0 16px 40px -18px rgba(246, 167, 200, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  background: linear-gradient(135deg, #39c5bb 0%, #7fd9d2 44%, #f48fb1 100%);
+  color: #ffffff;
+  box-shadow: 0 14px 30px -16px rgba(57, 197, 187, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.45);
 }
-.btn--primary:hover { box-shadow: 0 22px 50px -20px rgba(246, 167, 200, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.8); }
+.btn--primary:hover { box-shadow: 0 20px 40px -18px rgba(244, 143, 177, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.55); }
 .btn--ghost {
   border-color: var(--line);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.82);
   color: var(--ink-soft);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }
-.btn--ghost:hover { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.2); color: var(--ink); }
+.btn--ghost:hover { background: #ffffff; border-color: var(--pink); color: var(--ink); }
 .btn--line {
   border-color: var(--line);
   background: transparent;
   color: var(--ink-soft);
 }
-.btn--line:hover { border-color: rgba(246, 167, 200, 0.5); color: var(--ink); background: rgba(246, 167, 200, 0.06); }
+.btn--line:hover { border-color: var(--pink); color: var(--ink); background: rgba(244, 143, 177, 0.1); }
 .btn--text { background: none; color: var(--ink-mute); padding-inline: 12px; }
 .btn--text:hover { color: var(--ink); }
 .btn--small { padding: 9px 16px; font-size: 13px; }
 .btn--hero { padding: 17px 30px; font-size: 15.5px; }
-.btn--danger { border-color: rgba(255, 143, 158, 0.35); color: #ffc3ca; }
+.btn--danger { border-color: rgba(255, 127, 146, 0.5); color: #dd5f76; }
 
 /* ------------------------------------------------------------
    Header
@@ -314,11 +314,12 @@ em { font-style: normal; }
   width: 42px;
   height: 42px;
   border-radius: 13px;
-  background: linear-gradient(150deg, rgba(255, 255, 255, 0.96), rgba(247, 184, 212, 0.75));
-  box-shadow: 0 8px 24px -10px rgba(247, 184, 212, 0.7);
+  background: linear-gradient(150deg, #ffffff, #ffe7f1);
+  border: 2px solid #b2ebf2;
+  box-shadow: 0 6px 16px -8px rgba(244, 143, 177, 0.6);
   flex: none;
 }
-.brand__mark svg { width: 26px; height: 26px; fill: #fdf6f9; stroke: #b06a8b; stroke-width: 1.1; }
+.brand__mark svg { width: 26px; height: 26px; fill: #ffd6e7; stroke: #f48fb1; stroke-width: 1.1; }
 .brand__mark--sm { width: 34px; height: 34px; border-radius: 10px; }
 .brand__mark--sm svg { width: 21px; height: 21px; }
 .brand__text {
@@ -378,7 +379,7 @@ em { font-style: normal; }
 .hero__title span:nth-child(2) { animation-delay: 0.14s; }
 .hero__title span:nth-child(3) { animation-delay: 0.23s; color: var(--ink-soft); font-size: 0.72em; }
 .hero__title em {
-  background: linear-gradient(100deg, var(--blue-soft), var(--pink-soft) 55%, var(--violet));
+  background: linear-gradient(100deg, #2fb3a8, #ef7aa0 62%, #b79bf0);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -408,7 +409,7 @@ em { font-style: normal; }
   font-size: 30px;
   font-weight: 500;
   letter-spacing: 0.02em;
-  background: linear-gradient(160deg, #fff, var(--pink-soft));
+  background: linear-gradient(90deg, #1faaa0, #ef7aa0);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -440,13 +441,13 @@ em { font-style: normal; }
   max-width: 440px;
   aspect-ratio: 0.92;
   padding: 26px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: 34px;
   background:
-    radial-gradient(90% 70% at 50% 30%, rgba(111, 201, 242, 0.12), transparent 65%),
-    radial-gradient(80% 70% at 50% 100%, rgba(246, 167, 200, 0.16), transparent 65%),
-    rgba(12, 13, 22, 0.62);
-  box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    radial-gradient(90% 70% at 50% 28%, rgba(224, 247, 250, 0.95), transparent 66%),
+    radial-gradient(80% 70% at 50% 100%, rgba(255, 232, 243, 0.95), transparent 66%),
+    rgba(255, 255, 255, 0.96);
+  box-shadow: 0 20px 46px -26px rgba(57, 197, 187, 0.55), inset 0 1px 0 #ffffff;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   display: flex;
@@ -458,7 +459,7 @@ em { font-style: normal; }
   content: "";
   position: absolute;
   inset: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(57, 197, 187, 0.16);
   border-radius: 26px;
   pointer-events: none;
 }
@@ -478,7 +479,7 @@ em { font-style: normal; }
   align-items: baseline;
   gap: 12px;
   padding-top: 16px;
-  border-top: 1px solid var(--line-soft);
+  border-top: 2px solid var(--line-soft);
 }
 .bloom-card figcaption span {
   font-family: var(--font-serif);
@@ -498,9 +499,9 @@ em { font-style: normal; }
 .hero__floaters span {
   position: absolute;
   padding: 5px 11px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 999px;
-  background: rgba(10, 11, 18, 0.7);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
   animation: float 7s ease-in-out infinite;
   animation-delay: calc(var(--i) * -1.3s);
@@ -518,7 +519,7 @@ em { font-style: normal; }
 /* marquee strip */
 .strip {
   margin-top: 52px;
-  border-block: 1px solid var(--line-soft);
+  border-block: 2px solid var(--line-soft);
   overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
@@ -561,7 +562,7 @@ em { font-style: normal; }
 .section__head h2 em,
 .panel__intro h2 em,
 .review-head h2 em {
-  background: linear-gradient(100deg, var(--blue-soft), var(--pink-soft));
+  background: linear-gradient(100deg, #2fb3a8, #ef7aa0);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -576,13 +577,13 @@ em { font-style: normal; }
 .dim-card {
   position: relative;
   padding: 26px 24px 22px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: var(--radius);
-  background: linear-gradient(170deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.018));
+  background: linear-gradient(170deg, #ffffff, #f6fdfe);
   overflow: hidden;
   transition: transform 0.35s var(--ease), border-color 0.35s, background 0.35s;
 }
-.dim-card:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, 0.16); background: linear-gradient(170deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.02)); }
+.dim-card:hover { transform: translateY(-4px); border-color: var(--pink); background: linear-gradient(170deg, #ffffff, #fff1f7); }
 .dim-card::after {
   content: "";
   position: absolute;
@@ -617,7 +618,7 @@ em { font-style: normal; }
   letter-spacing: 0.16em;
   color: var(--ink-faint);
   padding: 3px 9px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 999px;
 }
 .dim-card--wide { grid-column: span 1; }
@@ -628,13 +629,13 @@ em { font-style: normal; }
 .panel {
   position: relative;
   padding: 46px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(80% 120% at 0% 0%, rgba(111, 201, 242, 0.1), transparent 55%),
-    radial-gradient(70% 110% at 100% 100%, rgba(246, 167, 200, 0.1), transparent 55%),
-    rgba(13, 14, 24, 0.55);
-  box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    radial-gradient(80% 120% at 0% 0%, rgba(224, 247, 250, 0.9), transparent 58%),
+    radial-gradient(70% 110% at 100% 100%, rgba(255, 232, 243, 0.9), transparent 58%),
+    rgba(255, 255, 255, 0.96);
+  box-shadow: 0 20px 46px -26px rgba(57, 197, 187, 0.5), inset 0 1px 0 #ffffff;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   overflow: hidden;
@@ -655,7 +656,7 @@ em { font-style: normal; }
   color: var(--pink);
   letter-spacing: 0.1em;
   padding-top: 3px;
-  border-top: 1px solid rgba(246, 167, 200, 0.4);
+  border-top: 2px solid rgba(244, 143, 177, 0.5);
 }
 .steps h3 { font-size: 15px; font-weight: 600; letter-spacing: 0.04em; margin-bottom: 6px; }
 .steps p { font-size: 13px; color: var(--ink-mute); line-height: 1.9; }
@@ -665,7 +666,7 @@ em { font-style: normal; }
   flex-wrap: wrap;
   gap: 12px 26px;
   padding-top: 26px;
-  border-top: 1px solid var(--line-soft);
+  border-top: 2px solid var(--line-soft);
   font-size: 11px;
   letter-spacing: 0.1em;
   color: var(--ink-faint);
@@ -679,7 +680,7 @@ em { font-style: normal; }
   grid-template-columns: minmax(0, 0.6fr) minmax(0, 1.4fr);
   gap: 46px;
   padding: 40px 0;
-  border-block: 1px solid var(--line-soft);
+  border-block: 2px solid var(--line-soft);
 }
 .notice__side h2 { margin-top: 16px; font-family: var(--font-serif); font-size: 30px; font-weight: 500; letter-spacing: 0.04em; }
 .notice__body { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 32px; }
@@ -694,19 +695,19 @@ em { font-style: normal; }
   position: relative;
   text-align: center;
   padding: 70px 30px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(60% 100% at 50% 0%, rgba(246, 167, 200, 0.16), transparent 60%),
-    radial-gradient(60% 100% at 50% 100%, rgba(111, 201, 242, 0.14), transparent 60%),
-    rgba(12, 13, 22, 0.6);
+    radial-gradient(60% 100% at 50% 0%, rgba(255, 232, 243, 0.95), transparent 62%),
+    radial-gradient(60% 100% at 50% 100%, rgba(224, 247, 250, 0.95), transparent 62%),
+    rgba(255, 255, 255, 0.96);
   overflow: hidden;
 }
 .final-cta::before {
   content: "";
   position: absolute;
   inset: -40%;
-  background: conic-gradient(from 0deg, transparent, rgba(246, 167, 200, 0.06), transparent 30%);
+  background: conic-gradient(from 0deg, transparent, rgba(244, 143, 177, 0.16), transparent 30%);
   animation: spin 18s linear infinite;
   pointer-events: none;
 }
@@ -730,7 +731,7 @@ em { font-style: normal; }
   gap: 20px;
   padding: 40px 0 46px;
   margin-top: 70px;
-  border-top: 1px solid var(--line-soft);
+  border-top: 2px solid var(--line-soft);
   font-size: 11.5px;
   color: var(--ink-faint);
   flex-wrap: wrap;
@@ -750,7 +751,7 @@ em { font-style: normal; }
   width: 100%;
   height: 100%;
   overflow: visible;
-  filter: drop-shadow(0 20px 34px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 16px 26px rgba(244, 143, 177, 0.28));
 }
 .bloom__layer { pointer-events: none; }
 .bloom__budwrap { transition: opacity 1s var(--ease); }
@@ -758,7 +759,7 @@ em { font-style: normal; }
   position: absolute;
   inset: 6%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 240, 246, 0.16), rgba(246, 167, 200, 0.06) 45%, transparent 68%);
+  background: radial-gradient(circle, rgba(255, 236, 245, 0.75), rgba(244, 143, 177, 0.18) 45%, transparent 68%);
   filter: blur(14px);
   animation: breathe 6s ease-in-out infinite;
   pointer-events: none;
@@ -804,7 +805,7 @@ em { font-style: normal; }
   letter-spacing: 0.12em;
   color: var(--ink-faint);
   padding: 6px 10px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 8px;
 }
 .quiz-quit {
@@ -813,15 +814,15 @@ em { font-style: normal; }
   width: 34px;
   height: 34px;
   padding: 0;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 10px;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.7);
   color: var(--ink-mute);
   cursor: pointer;
   transition: color 0.2s, border-color 0.2s, background 0.2s;
 }
 .quiz-quit svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
-.quiz-quit:hover { color: var(--ink); border-color: var(--line); background: rgba(255, 255, 255, 0.05); }
+.quiz-quit:hover { color: var(--ink); border-color: var(--pink); background: #ffffff; }
 
 .quiz-body {
   flex: 1;
@@ -843,7 +844,7 @@ em { font-style: normal; }
   position: relative;
   height: 4px;
   border-radius: 99px;
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(57, 197, 187, 0.14);
   overflow: visible;
 }
 .progress-track > span {
@@ -851,30 +852,30 @@ em { font-style: normal; }
   height: 100%;
   width: 0%;
   border-radius: 99px;
-  background: linear-gradient(90deg, var(--blue), #fdf6f9 50%, var(--pink));
-  box-shadow: 0 0 14px rgba(246, 167, 200, 0.6);
+  background: linear-gradient(90deg, #39c5bb, #80deea 50%, #f48fb1);
+  box-shadow: 0 0 14px rgba(244, 143, 177, 0.55);
   transition: width 0.5s var(--ease);
 }
-.progress-track__tick { position: absolute; top: -3px; width: 1px; height: 10px; background: rgba(255, 255, 255, 0.16); }
+.progress-track__tick { position: absolute; top: -3px; width: 1px; height: 10px; background: rgba(57, 197, 187, 0.25); }
 .dim-dots { display: flex; gap: 6px; margin-top: 12px; }
 .dim-dots i {
   height: 2px;
   flex: 1;
   border-radius: 2px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(57, 197, 187, 0.16);
   transition: background 0.4s;
 }
-.dim-dots i.is-done { background: rgba(246, 167, 200, 0.35); }
+.dim-dots i.is-done { background: rgba(244, 143, 177, 0.5); }
 
 .quiz-card {
   position: relative;
   padding: 38px 40px 30px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(90% 90% at 0% 0%, rgba(111, 201, 242, 0.07), transparent 55%),
-    linear-gradient(170deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
-  box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    radial-gradient(90% 90% at 0% 0%, rgba(224, 247, 250, 0.9), transparent 58%),
+    #ffffff;
+  box-shadow: 0 20px 44px -34px rgba(57, 197, 187, 0.5), inset 0 1px 0 #ffffff;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   overflow: hidden;
@@ -883,7 +884,7 @@ em { font-style: normal; }
   position: absolute;
   width: 26px;
   height: 26px;
-  border: 1px solid rgba(246, 167, 200, 0.3);
+  border: 1px solid rgba(244, 143, 177, 0.45);
   pointer-events: none;
 }
 .quiz-card__corner--tl { top: 16px; left: 16px; border-right: 0; border-bottom: 0; border-radius: 8px 0 0 0; }
@@ -922,9 +923,9 @@ em { font-style: normal; }
   gap: 14px;
   width: 100%;
   padding: 14px 18px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.022);
+  background: rgba(255, 255, 255, 0.85);
   color: var(--ink-soft);
   font-size: 14.5px;
   text-align: left;
@@ -937,7 +938,7 @@ em { font-style: normal; }
   width: 24px;
   height: 24px;
   border-radius: 7px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   font-size: 11px;
   font-variant-numeric: tabular-nums;
   color: var(--ink-faint);
@@ -949,21 +950,21 @@ em { font-style: normal; }
   width: 3px;
   height: 16px;
   border-radius: 3px;
-  background: var(--bar, rgba(255, 255, 255, 0.12));
+  background: var(--bar, rgba(57, 197, 187, 0.35));
   flex: none;
   opacity: 0.55;
   transition: opacity 0.2s, height 0.2s;
 }
-.opt:hover { border-color: rgba(255, 255, 255, 0.2); background: rgba(255, 255, 255, 0.05); color: var(--ink); transform: translateX(3px); }
+.opt:hover { border-color: #80deea; background: #ffffff; color: var(--ink); transform: translateX(3px); }
 .opt:hover .opt__bar { opacity: 1; height: 22px; }
 .opt[aria-checked="true"] {
-  border-color: rgba(246, 167, 200, 0.6);
-  background: linear-gradient(100deg, rgba(246, 167, 200, 0.14), rgba(111, 201, 242, 0.06));
-  color: #fff;
-  box-shadow: 0 8px 30px -16px rgba(246, 167, 200, 0.7);
+  border-color: var(--pink);
+  background: linear-gradient(100deg, #ffeaf3, #e8fbfd);
+  color: var(--ink);
+  box-shadow: 0 10px 24px -16px rgba(244, 143, 177, 0.65);
 }
-.opt[aria-checked="true"] .opt__key { background: var(--pink-soft); color: #1a1220; border-color: transparent; font-weight: 700; }
-.opt[aria-checked="true"] .opt__bar { opacity: 1; height: 22px; background: linear-gradient(180deg, var(--pink-soft), var(--blue-soft)); }
+.opt[aria-checked="true"] .opt__key { background: var(--pink); color: #ffffff; border-color: transparent; font-weight: 700; }
+.opt[aria-checked="true"] .opt__bar { opacity: 1; height: 22px; background: linear-gradient(180deg, var(--pink), var(--blue)); }
 
 .quiz-card__foot {
   display: flex;
@@ -972,7 +973,7 @@ em { font-style: normal; }
   gap: 14px;
   margin-top: 22px;
   padding-top: 20px;
-  border-top: 1px solid var(--line-soft);
+  border-top: 2px solid var(--line-soft);
 }
 .btn--back, .btn--next { padding: 11px 18px; font-size: 13px; }
 .quiz-hintline { font-size: 11.5px; color: var(--ink-faint); text-align: center; flex: 1; }
@@ -980,14 +981,14 @@ em { font-style: normal; }
 .quiz-side { position: sticky; top: 26px; display: grid; gap: 16px; }
 .side-flower {
   padding: 20px 18px 18px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: var(--radius);
-  background: rgba(255, 255, 255, 0.025);
+  background: rgba(255, 255, 255, 0.75);
   text-align: center;
 }
-.side-meta { display: flex; align-items: baseline; justify-content: space-between; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--line-soft); }
+.side-meta { display: flex; align-items: baseline; justify-content: space-between; margin-top: 8px; padding-top: 12px; border-top: 2px solid var(--line-soft); }
 .side-meta__key { font-size: 10px; letter-spacing: 0.2em; color: var(--ink-faint); }
-.side-meta b { font-family: var(--font-serif); font-size: 20px; font-weight: 500; color: var(--pink-soft); }
+.side-meta b { font-family: var(--font-sans); font-size: 20px; font-weight: 700; color: var(--pink); }
 .side-caption { margin-top: 8px; font-size: 11px; color: var(--ink-faint); line-height: 1.8; }
 .side-legend { display: grid; gap: 8px; }
 .side-legend__row { display: flex; align-items: center; gap: 9px; font-size: 11px; color: var(--ink-faint); }
@@ -1009,9 +1010,9 @@ em { font-style: normal; }
   align-items: flex-start;
   gap: 12px;
   padding: 13px 15px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.022);
+  background: #ffffff;
   text-align: left;
   cursor: pointer;
   transition: border-color 0.2s, background 0.2s;
@@ -1019,7 +1020,7 @@ em { font-style: normal; }
 .review-item:hover { border-color: rgba(246, 167, 200, 0.4); background: rgba(246, 167, 200, 0.06); }
 .review-item__no { font-family: var(--font-serif); font-size: 12px; color: var(--ink-faint); min-width: 20px; }
 .review-item__text { flex: 1; font-size: 12.5px; color: var(--ink-soft); line-height: 1.65; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.review-item__ans { font-size: 11px; color: var(--pink-soft); max-width: 76px; text-align: right; flex: none; }
+.review-item__ans { font-size: 11px; color: var(--pink); max-width: 76px; text-align: right; flex: none; }
 .review-item--empty { border-style: dashed; }
 .review-item--empty .review-item__ans { color: var(--ink-faint); }
 .review-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 26px; }
@@ -1036,7 +1037,7 @@ em { font-style: normal; }
   font-size: 9.5px;
   letter-spacing: 0.26em;
   color: var(--ink-faint);
-  border-bottom: 1px solid var(--line-soft);
+  border-bottom: 2px solid var(--line-soft);
 }
 .verdict {
   display: grid;
@@ -1045,13 +1046,13 @@ em { font-style: normal; }
   align-items: center;
   margin-top: 34px;
   padding: 36px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(70% 90% at 0% 0%, rgba(111, 201, 242, 0.12), transparent 60%),
-    radial-gradient(70% 90% at 100% 100%, rgba(246, 167, 200, 0.13), transparent 60%),
-    rgba(13, 14, 24, 0.58);
-  box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    radial-gradient(70% 90% at 0% 0%, rgba(224, 247, 250, 0.92), transparent 62%),
+    radial-gradient(70% 90% at 100% 100%, rgba(255, 232, 243, 0.92), transparent 62%),
+    rgba(255, 255, 255, 0.96);
+  box-shadow: 0 20px 46px -32px rgba(57, 197, 187, 0.5), inset 0 1px 0 #ffffff;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
 }
@@ -1062,8 +1063,8 @@ em { font-style: normal; }
   right: 12%;
   font-family: var(--font-serif);
   font-size: 30px;
-  color: var(--pink-soft);
-  opacity: 0.5;
+  color: var(--pink);
+  opacity: 0.35;
   writing-mode: vertical-rl;
   letter-spacing: 0.2em;
 }
@@ -1078,10 +1079,10 @@ em { font-style: normal; }
 }
 .verdict__epithet { font-family: var(--font-serif); font-size: 15px; color: var(--ink-soft); letter-spacing: 0.06em; }
 .verdict__lead { margin-top: 16px; font-size: 13.5px; color: var(--ink-mute); line-height: 1.9; max-width: 56ch; }
-.verdict__score { display: flex; align-items: flex-start; gap: 26px; margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--line-soft); }
+.verdict__score { display: flex; align-items: flex-start; gap: 26px; margin-top: 26px; padding-top: 24px; border-top: 2px solid var(--line-soft); }
 .score-ring { position: relative; width: 118px; height: 118px; flex: none; }
 .score-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-.score-ring__bg { fill: none; stroke: rgba(255, 255, 255, 0.08); stroke-width: 6; }
+.score-ring__bg { fill: none; stroke: #e0f7fa; stroke-width: 6; }
 .score-ring__bar {
   fill: none;
   stroke: url(#scoreGrad);
@@ -1104,12 +1105,12 @@ em { font-style: normal; }
   letter-spacing: 0.06em;
   padding: 4px 10px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 2px solid var(--line);
   color: var(--ink-soft);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.85);
 }
-.tag--pink { border-color: rgba(246, 167, 200, 0.32); color: var(--pink-soft); background: rgba(246, 167, 200, 0.07); }
-.tag--blue { border-color: rgba(111, 201, 242, 0.32); color: var(--blue-soft); background: rgba(111, 201, 242, 0.07); }
+.tag--pink { border-color: rgba(244, 143, 177, 0.4); color: #c9567f; background: rgba(244, 143, 177, 0.12); }
+.tag--blue { border-color: rgba(57, 197, 187, 0.4); color: #1f9c93; background: rgba(57, 197, 187, 0.12); }
 
 .result-disclaimer-strip {
   margin: 18px 0 0;
@@ -1127,10 +1128,10 @@ em { font-style: normal; }
 .card {
   min-width: 0;
   padding: 26px 26px 22px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: var(--radius);
-  background: linear-gradient(170deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.018));
-  box-shadow: 0 20px 50px -40px #000;
+  background: #ffffff;
+  box-shadow: 0 14px 34px -26px rgba(57, 197, 187, 0.55);
 }
 .card__head { margin-bottom: 18px; }
 .card__kicker { font-size: 9px; letter-spacing: 0.26em; color: var(--ink-faint); }
@@ -1138,20 +1139,20 @@ em { font-style: normal; }
 .card__note { margin-top: 14px; font-size: 11px; color: var(--ink-faint); line-height: 1.8; }
 .radar { display: grid; place-items: center; }
 .radar svg { width: 100%; max-width: 420px; height: auto; overflow: visible; }
-.radar__grid { fill: none; stroke: rgba(255, 255, 255, 0.1); stroke-width: 1; }
-.radar__axis { stroke: rgba(255, 255, 255, 0.08); stroke-width: 1; }
-.radar__area { fill: rgba(246, 167, 200, 0.16); stroke: var(--pink-soft); stroke-width: 1.8; stroke-linejoin: round; filter: drop-shadow(0 0 10px rgba(246, 167, 200, 0.35)); }
-.radar__dot { fill: #fff; stroke: var(--pink); stroke-width: 2; }
-.radar__label { font-family: var(--font-sans); font-size: 11.5px; fill: var(--ink-soft); letter-spacing: 0.04em; }
-.radar__value { font-family: var(--font-serif); font-size: 15px; fill: #fff; }
+.radar__grid { fill: none; stroke: rgba(57, 197, 187, 0.3); stroke-width: 1; }
+.radar__axis { stroke: rgba(57, 197, 187, 0.16); stroke-width: 1; }
+.radar__area { fill: rgba(244, 143, 177, 0.2); stroke: var(--pink); stroke-width: 1.8; stroke-linejoin: round; filter: drop-shadow(0 0 10px rgba(246, 167, 200, 0.35)); }
+.radar__dot { fill: #ffffff; stroke: var(--pink); stroke-width: 2; }
+.radar__label { font-family: var(--font-sans); font-size: 11.5px; font-weight: 600; fill: var(--ink-soft); letter-spacing: 0.04em; }
+.radar__value { font-family: var(--font-sans); font-size: 15px; font-weight: 700; fill: var(--ink); }
 .radar__dim { font-size: 8.5px; fill: var(--ink-faint); letter-spacing: 0.16em; }
 
 .bar-list { display: grid; gap: 15px; }
 .bar-row { display: grid; grid-template-columns: 78px minmax(0, 1fr) 38px; align-items: center; gap: 12px; }
 .bar-row__name { font-size: 12px; color: var(--ink-soft); letter-spacing: 0.06em; }
-.bar-row__track { height: 7px; border-radius: 99px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
+.bar-row__track { height: 9px; border-radius: 99px; background: rgba(57, 197, 187, 0.14); overflow: hidden; }
 .bar-row__fill { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, var(--blue), var(--pink)); transition: width 1.1s var(--ease); }
-.bar-row__fill--rev { background: linear-gradient(90deg, #59657f, #8fa3c8); }
+.bar-row__fill--rev { background: linear-gradient(90deg, #b9dfe8, #7fc4d4); }
 .bar-row__num { font-family: var(--font-serif); font-size: 15px; text-align: right; color: var(--ink); font-variant-numeric: tabular-nums; }
 
 .card--readout { margin-top: 18px; }
@@ -1163,7 +1164,7 @@ em { font-style: normal; }
   align-items: start;
   width: 100%;
   padding: 16px 0;
-  border-top: 1px solid var(--line-soft);
+  border-top: 2px solid var(--line-soft);
 }
 .readout__row > *, .readout__body { min-width: 0; }
 .readout__row:first-child { border-top: 0; padding-top: 0; }
@@ -1180,29 +1181,29 @@ em { font-style: normal; }
 .consistency-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
 .check {
   padding: 16px 18px;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 13px;
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(255, 255, 255, 0.8);
 }
 .check__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 7px; }
 .check__name { font-size: 12px; color: var(--ink-soft); letter-spacing: 0.04em; }
 .check__badge { font-size: 9.5px; letter-spacing: 0.12em; padding: 2px 8px; border-radius: 999px; border: 1px solid; }
-.check__badge--ok { color: #a8e6c1; border-color: rgba(168, 230, 193, 0.3); background: rgba(168, 230, 193, 0.07); }
-.check__badge--warn { color: var(--gold); border-color: rgba(242, 207, 142, 0.3); background: rgba(242, 207, 142, 0.07); }
-.check__badge--note { color: var(--blue-soft); border-color: rgba(111, 201, 242, 0.3); background: rgba(111, 201, 242, 0.07); }
+.check__badge--ok { color: #2f9c74; border-color: rgba(47, 156, 116, 0.3); background: rgba(47, 156, 116, 0.08); }
+.check__badge--warn { color: #b1832f; border-color: rgba(177, 131, 47, 0.3); background: rgba(234, 183, 100, 0.12); }
+.check__badge--note { color: var(--blue); border-color: rgba(57, 197, 187, 0.3); background: rgba(57, 197, 187, 0.08); }
 .check p { font-size: 11.5px; color: var(--ink-mute); line-height: 1.8; }
 
 .card--profile { margin-top: 18px; }
 .profile { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
-.profile__item { padding: 13px 15px; border: 1px solid var(--line-soft); border-radius: 12px; background: rgba(255, 255, 255, 0.022); }
+.profile__item { padding: 13px 15px; border: 2px solid var(--line-soft); border-radius: 12px; background: #f7feff; }
 .profile__item span { display: block; font-size: 10px; letter-spacing: 0.1em; color: var(--ink-faint); margin-bottom: 4px; }
 .profile__item b { display: block; font-size: 13px; font-weight: 500; color: var(--ink); letter-spacing: 0.02em; }
-.profile__label { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line-soft); }
+.profile__label { margin-top: 20px; padding-top: 18px; border-top: 2px solid var(--line-soft); }
 .profile__label > span { font-size: 12px; color: var(--ink-mute); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
 .chip {
   padding: 7px 14px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: 999px;
   background: transparent;
   color: var(--ink-mute);
@@ -1211,7 +1212,7 @@ em { font-style: normal; }
   transition: all 0.2s;
 }
 .chip:hover { border-color: rgba(246, 167, 200, 0.45); color: var(--ink); }
-.chip[aria-pressed="true"] { background: rgba(246, 167, 200, 0.14); border-color: rgba(246, 167, 200, 0.6); color: #fff; }
+.chip[aria-pressed="true"] { background: #ffe0ec; border-color: var(--pink); color: #a34d6c; }
 
 .result-two { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 18px; margin-top: 18px; }
 .next-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; counter-reset: n; width: 100%; }
@@ -1248,7 +1249,7 @@ em { font-style: normal; }
 .result-disclaimer {
   margin-top: 26px;
   padding-top: 20px;
-  border-top: 1px solid var(--line-soft);
+  border-top: 2px solid var(--line-soft);
   font-size: 11px;
   color: var(--ink-faint);
   line-height: 1.9;
@@ -1266,16 +1267,16 @@ em { font-style: normal; }
   color: var(--ink);
   overflow: visible;
 }
-.dialog::backdrop { background: rgba(5, 6, 12, 0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.dialog::backdrop { background: rgba(34, 40, 49, 0.32); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .dialog__panel {
   position: relative;
   padding: 34px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(80% 70% at 50% 0%, rgba(246, 167, 200, 0.12), transparent 60%),
-    #10111b;
-  box-shadow: 0 50px 120px -40px #000;
+    radial-gradient(80% 70% at 50% 0%, rgba(255, 238, 245, 0.9), transparent 62%),
+    #ffffff;
+  box-shadow: 0 30px 70px -40px rgba(57, 197, 187, 0.55);
   animation: dialogIn 0.35s var(--ease) both;
 }
 .dialog__panel--tight { padding: 32px; }
@@ -1293,7 +1294,7 @@ em { font-style: normal; }
   width: 32px;
   height: 32px;
   padding: 0;
-  border: 1px solid var(--line-soft);
+  border: 2px solid var(--line-soft);
   border-radius: 9px;
   background: transparent;
   color: var(--ink-faint);
@@ -1317,9 +1318,9 @@ em { font-style: normal; }
   z-index: 300;
   transform: translate(-50%, 20px);
   padding: 11px 20px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: 999px;
-  background: rgba(16, 17, 27, 0.94);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   color: var(--ink);
@@ -1327,7 +1328,7 @@ em { font-style: normal; }
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.3s, transform 0.3s var(--ease);
-  box-shadow: 0 20px 50px -20px #000;
+  box-shadow: 0 16px 34px -22px rgba(244, 143, 177, 0.6);
   max-width: calc(100% - 40px);
   text-align: center;
 }
@@ -1439,6 +1440,36 @@ em { font-style: normal; }
 }
 
 
+  /* ============================================================
+     猫窝皮肤 · 收尾补丁
+     ============================================================ */
+  .bloom-card, .panel, .verdict, .quiz-card, .dialog__panel, .final-cta {
+    border: 3px solid #b2ebf2;
+    border-radius: var(--radius-lg);
+  }
+  .card, .dim-card, .side-flower, .check, .profile__item, .bloom-card::before, .review-item {
+    border-color: var(--line);
+  }
+  .hero__title, .section__head h2, .panel__intro h2, .notice__side h2,
+  .final-cta h2, .quiz-question, .verdict__title, .card__head h2,
+  .review-head h2, .dialog__title, .brand__text, .dim-card h3,
+  .readout__name b, .score-ring__num b, .bar-row__num, .readout__score {
+    font-weight: 700;
+  }
+  .btn { font-weight: 700; }
+  .quiz-card__corner { border-width: 2px; }
+  .opt { border-radius: 14px; }
+  .tag { border-radius: 999px; }
+  .site-foot { border-top: 2px dashed #d5f2f7; }
+  .hero__note { color: var(--ink-mute); }
+  [hidden] { display: none !important; }
+  .strip { border-block: 2px dashed #d5f2f7; }
+  .notice { border-block: 2px dashed #d5f2f7; }
+  .result-disclaimer-strip { border-left-width: 4px; border-radius: 0 14px 14px 0; }
+  .dim-card__weight { border-radius: 999px; }
+  .eyebrow { letter-spacing: 0.18em; }
+  .hero__title span:nth-child(3) { color: var(--ink-mute); font-weight: 500; }
+
   </style>
 </head>
 <body data-view="home">
@@ -1465,7 +1496,7 @@ em { font-style: normal; }
           <span class="brand__mark" aria-hidden="true">
             <svg viewBox="0 0 32 32"><path d="M16 5c4.6 4.2 6.7 7.6 6.7 11.4A6.7 6.7 0 0 1 16 23.1a6.7 6.7 0 0 1-6.7-6.7C9.3 12.6 11.4 9.2 16 5Z"/></svg>
           </span>
-          <span class="brand__text">栀子<small>GARDENIA · MtF TEST</small></span>
+          <span class="brand__text">猫窝测试<small>CAT NEST · MtF TEST</small></span>
         </button>
         <nav class="site-nav" aria-label="页面导航">
           <a href="#dimensions">五个维度</a>
@@ -1473,57 +1504,57 @@ em { font-style: normal; }
           <a href="#notice">重要说明</a>
         </nav>
         <div class="site-head__actions">
-          <button class="btn btn--ghost btn--small" type="button" data-action="start">开始测试</button>
+          <button class="btn btn--ghost btn--small" type="button" data-action="start">开始答题喵</button>
         </div>
       </header>
 
       <main id="main">
         <section class="hero">
           <div class="hero__copy">
-            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> A QUIET TEST ABOUT WHO YOU ARE<span class="eyebrow__line" aria-hidden="true"></span></p>
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> 🐾 一个安静的小测试<span class="eyebrow__line" aria-hidden="true"></span></p>
             <h1 class="hero__title">
-              <span>如果心里</span>
-              <span>住着一个<em>女孩</em>，</span>
-              <span>你听见她了吗？</span>
+              <span>心里偷偷住着</span>
+              <span>一个<em>女孩子</em>？</span>
+              <span>进猫窝慢慢说，不着急喵</span>
             </h1>
             <p class="hero__lead">
-              这不是一张「你是不是跨性别」的判决书。<br>
-              它只是想陪你把那些反复出现、却一直没被认真对待的感受，<br>
-              摊开在灯下看一遍。
+              这里不判分，也不给你贴标签喵。<br>
+              就是 50 道小问题，陪你把那些一直憋着、<br>
+              又不好意思说出口的小想法，翻出来看一看。
             </p>
 
             <div class="hero__stats" aria-label="测试信息">
-              <div><b>50</b><span>道题</span></div>
+              <div><b>50</b><span>道小问题</span></div>
               <i aria-hidden="true"></i>
-              <div><b>5</b><span>个维度</span></div>
+              <div><b>5</b><span>个方面</span></div>
               <i aria-hidden="true"></i>
-              <div><b>≈8</b><span>分钟</span></div>
+              <div><b>≈8</b><span>分钟喵</span></div>
             </div>
 
             <div class="hero__actions">
               <button class="btn btn--primary btn--hero" type="button" data-action="start">
-                <span>开始测试</span>
+                <span>开始答题喵</span>
                 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
               </button>
               <button class="btn btn--line" type="button" id="resumeBtn" hidden>
-                <span>继续上次</span>
+                <span>接着上次喵</span>
                 <span class="btn__meta" id="resumeMeta">0 / 50</span>
               </button>
             </div>
 
             <p class="hero__note">
               <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="6.5" rx="1.6"/><path d="M5.3 7V5.2a2.7 2.7 0 0 1 5.4 0V7"/></svg>
-              答案只存在你自己的浏览器里，不上传、不联网、不需要登录。
+              答案只待在你自己的浏览器里喵，不上传、不联网、也不用登录 🐾
             </p>
           </div>
 
           <div class="hero__art">
             <figure class="bloom-card">
-              <span class="bloom-card__tag">FIG. 01 — GARDENIA</span>
+              <span class="bloom-card__tag">🐾 小窝一角</span>
               <div class="bloom bloom--hero" id="bloomHero" aria-hidden="true"></div>
               <figcaption>
-                <span>栀子</span>
-                <small>花苞藏得很深，开的时候却很白。</small>
+                <span>猫窝测试</span>
+                <small>答一题，它就开一点喵。</small>
               </figcaption>
             </figure>
           </div>
@@ -1539,10 +1570,10 @@ em { font-style: normal; }
         <section class="section" id="dimensions">
           <div class="section__head">
             <div>
-              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> FIVE DIMENSIONS</p>
-              <h2>五个维度，<em>不是一道判断题</em></h2>
+              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> 🐾 五个小方面</p>
+              <h2>五个小方面，<em>不是考试喵</em></h2>
             </div>
-            <p>「我是不是 MtF」很少是一个瞬间能回答的问题。它更像五条线索：你如何认同自己、如何感受身体、如何在关系里站位、想不想行动，以及是什么在拦着你。</p>
+            <p>「我是不是 MtF」这种问题，基本没法一秒答上来喵。它更像五条小线索：你怎么看自己、怎么感受身体、在关系里站哪儿、想不想真的动一动，以及是什么在拦着你。</p>
           </div>
           <div class="dim-grid" id="dimGrid"></div>
         </section>
@@ -1550,36 +1581,36 @@ em { font-style: normal; }
         <section class="section" id="method">
           <div class="panel panel--method">
             <div class="panel__intro">
-              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> HOW IT WORKS</p>
-              <h2>每一次，<br>题目都<em>不一样</em></h2>
+              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> 🐾 怎么算的</p>
+              <h2>每次进来，<br>题目都<em>不太一样喵</em></h2>
             </div>
             <ol class="steps">
               <li>
                 <span class="steps__num">01</span>
                 <div>
-                  <h3>先洗牌，再出题</h3>
-                  <p>题库共 60 道计分题、10 道探索题。每次测试都会重新随机抽取 50 道并彻底打乱顺序，同一份答案不会出现第二次。</p>
+                  <h3>先洗牌，再出题喵</h3>
+                  <p>题库里有 60 道计分题、10 道探索题。每次随机抽 50 道、打乱顺序，所以基本抽不到同一张卷子喵。</p>
                 </div>
               </li>
               <li>
                 <span class="steps__num">02</span>
                 <div>
-                  <h3>五个维度，各自计分</h3>
-                  <p>每个维度随机抽 8 题。另有反向题，防止「一路点同意」把结果刷高。量表左右方向也会随机翻转，请看清再选。</p>
+                  <h3>五个方面，分开算分</h3>
+                  <p>每个方面抽 8 题，还夹着几道反向题，防止一路狂点「同意」把分刷高。选项左右顺序也会乱跳，选之前看清喵。</p>
                 </div>
               </li>
               <li>
                 <span class="steps__num">03</span>
                 <div>
-                  <h3>一份可以被讨论的侧写</h3>
-                  <p>得到倾向指数、五维雷达图、逐维解读、一致性检查与下一步建议，还可以保存成一张海报。</p>
+                  <h3>一份可以拿去聊的小侧写</h3>
+                  <p>答完会给你倾向指数、五维雷达图、逐条解读、一致性检查和下一步小建议，还能存成一张海报喵。</p>
                 </div>
               </li>
             </ol>
             <div class="panel__foot">
-              <span>题库 70 题 · 每次抽 50 题</span>
-              <span>答案自动保存在本机</span>
-              <span>支持键盘 1–5 作答</span>
+              <span>题库 70 题，每次抽 50 题喵</span>
+              <span>答案自动存在本机</span>
+              <span>键盘 1–5 也能答喵</span>
             </div>
           </div>
         </section>
@@ -1587,25 +1618,25 @@ em { font-style: normal; }
         <section class="section" id="notice">
           <div class="notice">
             <div class="notice__side">
-              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> PLEASE READ</p>
-              <h2>在你开始之前</h2>
+              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> 🐾 先看这里</p>
+              <h2>开始之前，先说几句喵</h2>
             </div>
             <div class="notice__body">
               <div class="notice__item">
-                <h3>它不是诊断</h3>
-                <p>本测试是自我探索工具，不能替代精神科、心理或内分泌科的专业评估。任何关于激素、手术、出柜的决定，都请与专业人士和可信任的人讨论。</p>
+                <h3>不是诊断喵</h3>
+                <p>这只是个自我探索的小测试，代替不了精神科、心理或内分泌科的专业评估。激素、手术、出柜这些决定，请和专业的人、信得过的人一起商量。</p>
               </div>
               <div class="notice__item">
-                <h3>它不是考试</h3>
-                <p>没有正确答案，也不需要「测出你是」。请凭第一反应作答，不要按你希望的结果去选。分数低完全不代表你有问题。</p>
+                <h3>也不是考试</h3>
+                <p>没有标准答案，也不用非得「测出点什么」喵。凭第一反应选就好，别按希望的结果去挑。分数低完全不代表你有问题。</p>
               </div>
               <div class="notice__item">
-                <h3>它不定义你</h3>
-                <p>性别是复杂的、可以流动的。跨性别女性、非二元、只是好奇、暂时不想命名——这些都值得被尊重。结果只是一个当下的截面。</p>
+                <h3>它定义不了你</h3>
+                <p>性别很复杂，也会变来变去喵。跨性别女性、非二元、只是好奇、暂时不想起名字——都很好。结果只是你此刻的一张快照。</p>
               </div>
               <div class="notice__item">
-                <h3>如果你正在难受</h3>
-                <p>若这些题目让你出现强烈的焦虑、自我否定或伤害自己的念头，请先停下来，联系你信得过的人或当地心理援助热线。你不需要一个人扛。</p>
+                <h3>如果答着答着难受了喵</h3>
+                <p>要是这些题让你很焦虑、一直否定自己，甚至冒出伤害自己的念头，先停下来喵。去联系信得过的人，或者当地心理援助热线。你不需要一个人扛。</p>
               </div>
             </div>
           </div>
@@ -1613,11 +1644,11 @@ em { font-style: normal; }
 
         <section class="section">
           <div class="final-cta">
-            <span class="final-cta__kicker">TAKE YOUR TIME</span>
-            <h2>不用急着有答案。<br>先诚实地，看一眼自己。</h2>
-            <p>全程约 8 分钟。中途可以退出，进度会自动留在本机。</p>
+            <span class="final-cta__kicker">🐾 慢慢来，不着急</span>
+            <h2>不用急着有答案喵。<br>先老老实实看一眼自己。</h2>
+            <p>大概 8 分钟喵。中途跑掉也没关系，进度会自动帮你留着。</p>
             <button class="btn btn--primary btn--hero" type="button" data-action="start">
-              <span>开始 50 题</span>
+              <span>开始 50 道小问题喵</span>
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
             </button>
           </div>
@@ -1625,9 +1656,9 @@ em { font-style: normal; }
       </main>
 
       <footer class="site-foot">
-        <div class="site-foot__brand"><span class="brand__mark brand__mark--sm" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5c4.6 4.2 6.7 7.6 6.7 11.4A6.7 6.7 0 0 1 16 23.1a6.7 6.7 0 0 1-6.7-6.7C9.3 12.6 11.4 9.2 16 5Z"/></svg></span><span>栀子 · MtF 性别倾向测试</span></div>
-        <p>本测试不构成医学或心理诊断，不收集任何个人数据。</p>
-        <span class="site-foot__meta">GARDENIA · MMXXVI</span>
+        <div class="site-foot__brand"><span class="brand__mark brand__mark--sm" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5c4.6 4.2 6.7 7.6 6.7 11.4A6.7 6.7 0 0 1 16 23.1a6.7 6.7 0 0 1-6.7-6.7C9.3 12.6 11.4 9.2 16 5Z"/></svg></span><span>猫窝测试 · MtF 性别倾向测试</span></div>
+        <p>只是个自我探索的小测试喵，不构成医学或心理诊断，也不收集任何个人数据。</p>
+        <span class="site-foot__meta">CAT NEST · MMXXVI 🐾</span>
       </footer>
     </div>
   </section>
@@ -1640,7 +1671,7 @@ em { font-style: normal; }
       <header class="quiz-head">
         <button class="brand brand--sm" type="button" data-action="quit" aria-label="退出测试，进度会保存">
           <span class="brand__mark brand__mark--sm" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5c4.6 4.2 6.7 7.6 6.7 11.4A6.7 6.7 0 0 1 16 23.1a6.7 6.7 0 0 1-6.7-6.7C9.3 12.6 11.4 9.2 16 5Z"/></svg></span>
-          <span class="brand__text">栀子<small>MtF · GARDENIA</small></span>
+          <span class="brand__text">猫窝测试<small>MtF · CAT NEST</small></span>
         </button>
         <div class="quiz-head__right">
           <span class="quiz-clock" id="quizClock" aria-hidden="true">00:00</span>
@@ -1719,7 +1750,7 @@ em { font-style: normal; }
       <header class="quiz-head">
         <button class="brand brand--sm" type="button" data-action="quiz" aria-label="回到答题">
           <span class="brand__mark brand__mark--sm" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5c4.6 4.2 6.7 7.6 6.7 11.4A6.7 6.7 0 0 1 16 23.1a6.7 6.7 0 0 1-6.7-6.7C9.3 12.6 11.4 9.2 16 5Z"/></svg></span>
-          <span class="brand__text">栀子<small>MtF · GARDENIA</small></span>
+          <span class="brand__text">猫窝测试<small>MtF · CAT NEST</small></span>
         </button>
         <button class="btn btn--ghost btn--small" type="button" data-action="quiz">回到答题</button>
       </header>
@@ -1742,18 +1773,18 @@ em { font-style: normal; }
   <section class="view view--result" id="resultView" aria-label="测试结果" hidden>
     <div class="result-wrap">
       <div class="result-masthead">
-        <span>GARDENIA REPORT · 栀子侧写</span>
+        <span>CAT NEST REPORT · 猫窝小侧写</span>
         <span id="reportMeta">MMXXVI · NO. 0000</span>
       </div>
 
       <article class="verdict">
         <div class="verdict__art">
           <div class="bloom bloom--result" id="bloomResult" aria-hidden="true"></div>
-          <span class="verdict__glyph" id="verdictGlyph" aria-hidden="true">栀</span>
+          <span class="verdict__glyph" id="verdictGlyph" aria-hidden="true">猫</span>
         </div>
         <div class="verdict__copy">
-          <p class="verdict__kicker" id="verdictKicker">TIER · 待计算</p>
-          <h1 class="verdict__title" id="verdictTitle">正在整理你的答案</h1>
+          <p class="verdict__kicker" id="verdictKicker">TIER · 算着呢喵</p>
+          <h1 class="verdict__title" id="verdictTitle">正在整理你的答案喵…</h1>
           <p class="verdict__epithet">「<span id="verdictEpithet">…</span>」</p>
           <p class="verdict__lead" id="verdictLead"></p>
 
@@ -1766,8 +1797,8 @@ em { font-style: normal; }
               <div class="score-ring__num"><b id="totalScore">0</b><span>/ 100</span></div>
             </div>
             <div class="verdict__score-copy">
-              <span class="verdict__score-label">综合倾向指数</span>
-              <p>由性别认同、身体感受、社会角色、过渡意愿四项加权，再减去内在阻力的拖拽。它衡量的是「这次作答里的 MtF 倾向有多强」，而不是「你是不是」。</p>
+              <span class="verdict__score-label">综合倾向指数喵</span>
+              <p>把性别认同、身体感受、社会角色、过渡意愿四项加权，再减掉内在阻力的拖拽。它算的是「这次作答里 MtF 倾向有多强」，不是「你是不是」喵。</p>
               <div class="verdict__tags" id="verdictTags"></div>
             </div>
           </div>
@@ -1780,26 +1811,26 @@ em { font-style: normal; }
         <article class="card card--radar">
           <div class="card__head">
             <span class="card__kicker">THE SHAPE</span>
-            <h2>五维形状</h2>
+            <h2>五个方面长这样喵</h2>
           </div>
           <div class="radar" id="radarWrap"></div>
-          <p class="card__note">越靠外，说明这次作答里这条线索越强。内在阻力是反向维度，越靠外代表拦着你的力量越大。</p>
+          <p class="card__note">越靠外，说明这条线索这次越强。内在阻力是反着算的：越靠外，拦着你的力量越大喵。</p>
         </article>
 
         <article class="card card--bars">
           <div class="card__head">
             <span class="card__kicker">THE SCALE</span>
-            <h2>分数排序</h2>
+            <h2>分数排排坐喵</h2>
           </div>
           <div class="bar-list" id="barList"></div>
-          <p class="card__note">分数经过题目数量归一化（0–100），不同维度可以直接比较；但每个维度问的是不同的事，不必相加成一个「总人格」。</p>
+          <p class="card__note">分数按题目数量折算成 0–100，几个方面可以直接比大小。但它们问的是不同的事，别硬加成一个「总人格」喵。</p>
         </article>
       </div>
 
       <article class="card card--readout">
         <div class="card__head">
           <span class="card__kicker">THE READING</span>
-          <h2>逐维解读</h2>
+          <h2>一条一条说喵</h2>
         </div>
         <div class="readout" id="readout"></div>
       </article>
@@ -1807,7 +1838,7 @@ em { font-style: normal; }
       <article class="card card--consistency" id="consistencyCard">
         <div class="card__head">
           <span class="card__kicker">CONSISTENCY CHECK</span>
-          <h2>一致性检查</h2>
+          <h2>有没有自己跟自己打架喵</h2>
         </div>
         <div id="consistencyBody"></div>
       </article>
@@ -1815,11 +1846,11 @@ em { font-style: normal; }
       <article class="card card--profile">
         <div class="card__head">
           <span class="card__kicker">ABOUT YOU</span>
-          <h2>你自己写的那部分</h2>
+          <h2>你自己写的那些</h2>
         </div>
         <div class="profile" id="profile"></div>
         <div class="profile__label">
-          <span>你愿意怎么称呼自己？</span>
+          <span>你想怎么称呼自己喵？</span>
           <div class="chips" id="labelChips" role="group" aria-label="身份标签"></div>
         </div>
       </article>
@@ -1828,20 +1859,20 @@ em { font-style: normal; }
         <article class="card card--next">
           <div class="card__head">
             <span class="card__kicker">WHAT NEXT</span>
-            <h2>可以做的几件小事</h2>
+            <h2>接下来能做的小事喵</h2>
           </div>
           <ol class="next-list" id="nextList"></ol>
         </article>
         <article class="card card--care">
           <div class="card__head">
             <span class="card__kicker">TAKE CARE</span>
-            <h2>无论结果如何</h2>
+            <h2>不管结果怎样喵</h2>
           </div>
           <p id="careText"></p>
           <ul class="care-list">
-            <li>医疗相关的决定，请找正规医院的性别门诊或精神科评估，不要自行用药。</li>
-            <li>「出柜」不是义务。安全永远排在诚实前面。</li>
-            <li>如果没人可以说，先找一个匿名社群，或写下你的感受。</li>
+            <li>医疗相关的决定，去正规医院的性别门诊或精神科做评估喵，别自己乱用药。</li>
+            <li>「出柜」不是义务喵。安全永远排在诚实前面。</li>
+            <li>实在没人可以说，先找个匿名社群，或者把感受写下来喵。</li>
           </ul>
         </article>
       </div>
@@ -1849,24 +1880,24 @@ em { font-style: normal; }
       <div class="result-actions">
         <button class="btn btn--primary" type="button" id="posterBtn">
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6 8l4 4 4-4M4 15.5h12"/></svg>
-          保存结果海报
+          存成一张海报喵
         </button>
         <button class="btn btn--line" type="button" id="copyBtn">
           <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="1.6"/><path d="M13 7V5.6A1.6 1.6 0 0 0 11.4 4H5.6A1.6 1.6 0 0 0 4 5.6v5.8A1.6 1.6 0 0 0 5.6 13H7"/></svg>
-          复制结果
+          复制这段喵
         </button>
-        <button class="btn btn--line" type="button" id="retakeBtn">重新测一次（重新洗牌）</button>
-        <button class="btn btn--text" type="button" data-action="home">回到首页</button>
+        <button class="btn btn--line" type="button" id="retakeBtn">再来一次（重新抽题喵）</button>
+        <button class="btn btn--text" type="button" data-action="home">回猫窝首页</button>
       </div>
 
       <p class="result-disclaimer">
-        本测试仅用于自我探索，不构成医学诊断、心理评估或任何形式的「资格认定」。分数低不代表你有问题，分数高也不代表你必须做什么。
-        性别认同是复杂的，最终只有你自己能定义你是谁。如果这些题目让你感到困扰，请与专业人士或你信任的人聊聊。
+        这只是个自我探索的小测试喵，不构成医学诊断、心理评估，也不是什么「资格认定」。分数低不代表你有问题，分数高也不代表你必须做什么。
+        性别认同很复杂，最后只有你自己能定义你是谁。如果这些题让你有点难受，找个专业的人或者信得过的人聊聊喵。
       </p>
 
       <footer class="site-foot">
-        <div class="site-foot__brand"><span class="brand__mark brand__mark--sm" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5c4.6 4.2 6.7 7.6 6.7 11.4A6.7 6.7 0 0 1 16 23.1a6.7 6.7 0 0 1-6.7-6.7C9.3 12.6 11.4 9.2 16 5Z"/></svg></span><span>栀子 · MtF 性别倾向测试</span></div>
-        <span class="site-foot__meta">GARDENIA · MMXXVI</span>
+        <div class="site-foot__brand"><span class="brand__mark brand__mark--sm" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5c4.6 4.2 6.7 7.6 6.7 11.4A6.7 6.7 0 0 1 16 23.1a6.7 6.7 0 0 1-6.7-6.7C9.3 12.6 11.4 9.2 16 5Z"/></svg></span><span>猫窝测试 · MtF 性别倾向测试</span></div>
+        <span class="site-foot__meta">CAT NEST · MMXXVI 🐾</span>
       </footer>
     </div>
   </section>
@@ -1913,7 +1944,7 @@ em { font-style: normal; }
 
   <script>
 /**
- * 栀子 · MtF 性别倾向测试
+ * 猫窝测试 · MtF 性别倾向测试
  * 题库与文案数据。
  *
  * 计分说明：
@@ -1930,96 +1961,101 @@ em { font-style: normal; }
       key: "identity",
       label: "性别认同",
       latin: "IDENTITY",
-      accent: "#7fd4ff",
+      card: "你心里对「我是女生」这件事有多确定喵。",
+      accent: "#39c5bb",
       weight: 0.32,
       high: {
-        tag: "内在方向清晰",
-        text: "你对自己的性别归属有相当明确的感受。那些「我本该是女孩」的念头不是一时兴起，而是反复出现、能够被你自己辨认出来的内在事实。",
+        tag: "心里挺清楚的",
+        text: "你对自己是女生这件事，心里其实挺清楚。那些「我本该是女孩」的念头不是一时兴起，是反复回来、你自己也认得出来的。",
       },
       mid: {
-        tag: "正在辨认的阶段",
-        text: "你能感到某种与「男性」身份的错位，但还没有完全说清楚它是什么。这不奇怪——性别认同常常是先有感觉、后有语言。",
+        tag: "还在慢慢认",
+        text: "你能感觉到自己跟「男生」这个身份有点对不上，但还说不清是哪里。很正常喵——这种事通常先有感觉，很久以后才有词。",
       },
       low: {
-        tag: "暂未出现明显错位",
-        text: "在这一组题上，你较少报告与男性身份的距离感。这不等于否定了什么，只说明此刻这条路还不是你主要的困扰来源。",
+        tag: "暂时没觉得别扭",
+        text: "这几题你选得不多，说明当男生对你来说还算顺。这不代表否定了什么，只是这条路暂时不是你最在意的事喵。",
       },
     },
     {
       key: "body",
       label: "身体感受",
       latin: "BODY",
-      accent: "#ffa9cf",
+      card: "照镜子、听自己声音时，那种「不像我」的感觉有多强。",
+      accent: "#f48fb1",
       weight: 0.25,
       high: {
-        tag: "身体层面的信号很强",
-        text: "你对自己的身体有相当具体的「这不是我」的感觉，尤其是那些让你显得更男性化的特征。这类不适往往最早出现，也最容易被误认为普通的自卑。",
+        tag: "身体在抗议喵",
+        text: "你对身上某些地方有很具体的「这不是我」的感觉，尤其是那些让你更像男生的特征。这种不舒服往往最早出现，也最容易被当成普通的不自信。",
       },
       mid: {
-        tag: "温和但持续的不适",
-        text: "你对身体的某些部分有明确的不喜欢，但并非每天都在刺痛你。它更像背景噪音，安静时更容易听见。",
+        tag: "不太喜欢，但不至于天天难受",
+        text: "你对身体某些部分确实不喜欢，但不是每天都在刺痛你。更像一点背景噪音，安静下来才听得见喵。",
       },
       low: {
-        tag: "身体感受不是主战场",
-        text: "你没把太多困扰放在身体上。性别这件事对有些人首先是身体，对另一些人首先是关系与身份——你是后一种也很正常。",
+        tag: "身体不是主战场",
+        text: "你没把太多困扰放在身体上。性别这件事，有人先卡在身体、有人先卡在关系和身份——你是后一种也很正常喵。",
       },
     },
     {
       key: "social",
       label: "社会角色",
       latin: "SOCIAL",
-      accent: "#b9a7ff",
+      card: "在别人面前演男生，演得累不累喵。",
+      accent: "#cbb8f0",
       weight: 0.20,
       high: {
-        tag: "社交位置明显错位",
-        text: "在「被当作男性对待」的场合里，你更容易感到僵硬、被看穿或需要表演。这说明你的性别体验高度依赖关系场景，而不只是独处时的感觉。",
+        tag: "在人前特别绷",
+        text: "被当成男生对待的时候，你更容易僵住、觉得被看穿，或者像在演戏。说明你的性别感受跟「在谁面前」关系很大，不只是一个人的时候的想法喵。",
       },
       mid: {
-        tag: "半适应的社交身份",
-        text: "你已经学会在大部分社交场合扮演「男生」，但会有一些瞬间让你突然意识到自己在演。你在两种状态之间切换，代价是持续的轻微消耗。",
+        tag: "一半习惯了，一半在演",
+        text: "大部分场合你已经会演「男生」了，但有些瞬间会突然意识到自己在演。两种状态来回切，代价是一直有点累喵。",
       },
       low: {
-        tag: "社交身份相对安稳",
-        text: "以男性身份被社会对待，对你来说大体是自然的。你的困扰（如果有）更多在别处，而不是在人际位置这一层。",
+        tag: "在人前还挺自在",
+        text: "被当成男生对待，对你来说大体自然。你的困扰（如果有）更多在别的地方，不在这一层喵。",
       },
     },
     {
       key: "practical",
       label: "过渡意愿",
       latin: "TRANSITION",
-      accent: "#ffd479",
+      card: "想不想真的做点什么：剪头发、换衣服、去医院问问。",
+      accent: "#eab764",
       weight: 0.23,
       high: {
-        tag: "已经在认真考虑行动",
-        text: "你不仅在想「我是不是」，也在想「如果要，我该怎么做」。你对激素、就医、日常过渡有具体兴趣或已经查过资料，这说明这件事已经从念头变成了人生选项。",
+        tag: "已经在认真想怎么办了",
+        text: "你不只在想「我是不是」，也在想「如果是，我该怎么做」。激素、看医生、日常怎么过渡，你查过，或者真的感兴趣——它已经从念头变成人生选项了喵。",
       },
       mid: {
-        tag: "心动但仍在观望",
-        text: "你想象过以女性身份生活，也研究过一些途径，但还没到要立刻行动的阶段。观望不是退缩，也可能是在等一个更安全的时机。",
+        tag: "心动，但还没动手",
+        text: "你想过以女生的身份生活，也查过一些路子，但还没到马上行动的地步。观望不是怂，可能只是还没等到一个够安全的时候喵。",
       },
       low: {
-        tag: "暂时停在想象层",
-        text: "比起真的改变生活，你更愿意把它留在想象或探索里。这也是一种诚实——不是每个念头都需要立刻兑现。",
+        tag: "先放在想象里",
+        text: "比起真的去改生活，你更愿意把它留在想象里。这也挺诚实的——不是每个念头都得马上兑现喵。",
       },
     },
     {
       key: "inhibition",
       label: "内在阻力",
       latin: "RESISTANCE",
-      accent: "#8fa3c8",
+      card: "怕被说、怕家人失望——这些阻力有多大喵。",
+      accent: "#8fb6c8",
       weight: -0.06,
       note: "反向维度：分数越高，代表自我怀疑、对他人眼光的恐惧与「我不该这样」的阻力越强。它会把其他维度的表达往回拉。",
       high: {
-        tag: "自我审查很重",
-        text: "你对这件事有相当强的恐惧与自我否定：怕家人、怕被否定、怕自己「不配」。请注意，这些感受本身并不否定你的性别——它们更多在说，你还没有一个安全的空间。",
+        tag: "有点把自己按住了",
+        text: "你对这件事有挺强的害怕和自我否定：怕家人、怕被说、怕自己「不配」。注意喵，这些感觉并不否定你的性别——它更多是在说，你还没有一个安全的空间。",
       },
       mid: {
-        tag: "有阻力，但仍在前行",
-        text: "你在意别人的看法，也会用「也许我只是想太多」来推开自己，但这种阻力还没有完全接管你的判断。",
+        tag: "有阻力，但还在往前走",
+        text: "你在意别人怎么看，也会用「也许我只是想太多」把自己推开，但这种阻力还没完全接管你的判断喵。",
       },
       low: {
-        tag: "相对少的自我否定",
-        text: "你在这一组题上报告的内在冲突较少，不太会用羞耻或恐惧来驳回自己的感受。这让你更容易听见自己真实的声音。",
+        tag: "不太为难自己",
+        text: "这几题你选得不多，不太会用羞耻或害怕来驳掉自己的感受。这样更容易听见自己真实的声音喵。",
       },
     },
   ];
@@ -2230,10 +2266,10 @@ em { font-style: normal; }
     {
       min: 80,
       key: "tier-1",
-      glyph: "栀",
+      glyph: "猫",
       title: "清晰的 MtF 倾向",
-      epithet: "早已知道答案的那一类",
-      lead: "你的答案在多个维度上高度一致：认同、身体、社交与行动意愿指向同一个方向。",
+      epithet: "早就知道答案的那一类喵",
+      lead: "你的答案在好几个方面都挺一致：认同、身体、社交、想不想行动，全都指向同一个方向喵。",
       body: "你不是「偶尔想想」。从内在认同到身体感受，再到对过渡的具体设想，你的答案呈现出少见的连贯性。这类结果通常意味着：关于「我是谁」你心里其实已有答案，剩下要处理的多半是安全、时机与支持系统，而不是身份本身。",
       next: "下一步不是再测一次，而是为这个答案寻找现实支撑：可信的人、专业的医疗信息，以及一个不会逼你立刻做决定的空间。",
     },
@@ -2242,8 +2278,8 @@ em { font-style: normal; }
       key: "tier-2",
       glyph: "芽",
       title: "明显的 MtF 倾向",
-      epithet: "反复回来的那个念头",
-      lead: "你身上的 MtF 倾向相当明显，只是不同维度之间的强度还不完全同步。",
+      epithet: "那个老是回来的念头",
+      lead: "你的 MtF 倾向挺明显的，只是这几个方面之间强度还没完全同步喵。",
       body: "你在认同与身体感受上都有清晰的信号，也想象过以女性身份生活。同时，某些部分（也许是社交、也许是行动，也许是内在阻力）仍在拉扯。这种「大部分清楚、局部犹豫」的状态非常常见，它不代表你不够确定，而说明你正在认真地权衡代价。",
       next: "试着找出拉扯你的那一块具体是什么——是家人的反应、经济成本，还是「我配不配」？把它写下来，比反复怀疑自己更有用。",
     },
@@ -2252,8 +2288,8 @@ em { font-style: normal; }
       key: "tier-3",
       glyph: "叶",
       title: "中度 MtF 倾向",
-      epithet: "心里有个声音，但还不够响",
-      lead: "你的答案里存在明确的信号，但强度与一致性都处在中间地带。",
+      epithet: "心里有个声音，但还不够响喵",
+      lead: "你的答案里有明确的信号，只是强度和一致性都还在中间地带喵。",
       body: "你可能在某些时刻非常确定，在另一些时刻又觉得「也许只是错觉」。这不是自相矛盾，而是探索期的常态：感受还在成形，语言还没跟上。你报告的阻力水平会显著影响最终得分——如果阻力偏高，你的真实倾向可能被低估了。",
       next: "与其问「我到底是不是」，不如记录「什么时候我最像自己」。把具体场景攒起来，答案会自己浮出来。",
     },
@@ -2262,8 +2298,8 @@ em { font-style: normal; }
       key: "tier-4",
       glyph: "苞",
       title: "轻度 MtF 倾向",
-      epithet: "偶尔路过的一种可能",
-      lead: "你的答案中有一部分与 MtF 经验重合，但整体分布更分散。",
+      epithet: "偶尔路过的一种可能喵",
+      lead: "你的答案有一部分和 MtF 的经验重合，但整体比较分散喵。",
       body: "你可能对女性化的表达有兴趣，也偶尔想象过另一种性别的生活，但这些感受还没有形成稳定的内核。它也可能被好奇、审美偏好或对某种生活方式的向往所解释。这不意味着感受是假的，只意味着现在还不需要急着给它命名。",
       next: "给自己一点时间和空间，允许这些感受存在，也允许它们不成为什么。探索不需要结论才算数。",
     },
@@ -2272,8 +2308,8 @@ em { font-style: normal; }
       key: "tier-5",
       glyph: "土",
       title: "当前倾向不明显",
-      epithet: "这条路此刻还不是你的",
-      lead: "就这次作答而言，你的答案没有指向明显的 MtF 倾向。",
+      epithet: "这条路现在还不是你的喵",
+      lead: "就这次作答来说，你的答案没指向明显的 MtF 倾向喵。",
       body: "这只是一个当下的截面，不是判决。人的性别体验会随年龄、关系、环境变化；也可能你只是在好奇，或把别的困扰（比如对外貌的不自信、对男性气质的压力）误认成了性别问题。两种都值得被认真对待。",
       next: "如果这些题目让你感到被触碰，说明仍有东西值得看一看。若没有，就把结果放下，去过你的生活。",
     },
@@ -2297,7 +2333,7 @@ em { font-style: normal; }
 
 
 /**
- * 栀子 · MtF 性别倾向测试
+ * 猫窝测试 · MtF 性别倾向测试
  * 运行逻辑：抽题洗牌 → 答题 → 评分 → 侧写 → 海报
  */
 (function () {
@@ -2309,8 +2345,8 @@ em { font-style: normal; }
     return;
   }
 
-  const STORE_KEY = "gardenia_mtf_progress_v1";
-  const LABEL_KEY = "gardenia_mtf_label_v1";
+  const STORE_KEY = "catnest_mtf_progress_v1";
+  const LABEL_KEY = "catnest_mtf_label_v1";
   const VIEWS = ["home", "quiz", "review", "result"];
 
   const $ = (sel, root) => (root || document).querySelector(sel);
@@ -2360,15 +2396,15 @@ em { font-style: normal; }
   }
 
   /* ============================================================
-     Bloom — SVG gardenia
+     Bloom — SVG flower
      ============================================================ */
   const B = 200;
   const LAYERS = [
-    { n: 6, len: 0.55, wid: 0.15, curl: 0.1, rot: 0, fillKey: "out", ink: "rgba(188,170,190,.18)" },
-    { n: 7, len: 0.74, wid: 0.2, curl: 0.15, rot: 24, fillKey: "out", ink: "rgba(255,255,255,.42)" },
-    { n: 6, len: 0.88, wid: 0.23, curl: 0.21, rot: 8, fillKey: "mid", ink: "rgba(255,255,255,.5)" },
-    { n: 6, len: 1, wid: 0.245, curl: 0.27, rot: 33, fillKey: "in", ink: "rgba(255,255,255,.56)" },
-    { n: 5, len: 0.72, wid: 0.17, curl: 0.16, rot: 58, fillKey: "heart", ink: "rgba(255,255,255,.5)" },
+    { n: 6, len: 0.55, wid: 0.15, curl: 0.1, rot: 0, fillKey: "out", ink: "rgba(244,143,177,.22)" },
+    { n: 7, len: 0.74, wid: 0.2, curl: 0.15, rot: 24, fillKey: "out", ink: "rgba(244,143,177,.34)" },
+    { n: 6, len: 0.88, wid: 0.23, curl: 0.21, rot: 8, fillKey: "mid", ink: "rgba(244,143,177,.38)" },
+    { n: 6, len: 1, wid: 0.245, curl: 0.27, rot: 33, fillKey: "in", ink: "rgba(244,143,177,.42)" },
+    { n: 5, len: 0.72, wid: 0.17, curl: 0.16, rot: 58, fillKey: "heart", ink: "rgba(244,143,177,.34)" },
   ];
 
   function petalPath(len, wid, curl) {
@@ -2389,13 +2425,13 @@ em { font-style: normal; }
     let defs = `
       <defs>
         <radialGradient id="${U("g-petal-out")}" cx="50%" cy="10%" r="85%">
-          <stop offset="0%" stop-color="#fffdfd"/><stop offset="60%" stop-color="#f8e7ef"/><stop offset="100%" stop-color="#eccfe0"/>
+          <stop offset="0%" stop-color="#ffffff"/><stop offset="60%" stop-color="#fbe4f0"/><stop offset="100%" stop-color="#f4c3dd"/>
         </radialGradient>
         <radialGradient id="${U("g-petal-mid")}" cx="50%" cy="12%" r="80%">
-          <stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#fbedf3"/><stop offset="100%" stop-color="#f2d5e4"/>
+          <stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#fbe4ef"/><stop offset="100%" stop-color="#f0c2d8"/>
         </radialGradient>
         <radialGradient id="${U("g-petal-in")}" cx="50%" cy="15%" r="75%">
-          <stop offset="0%" stop-color="#ffffff"/><stop offset="62%" stop-color="#fdf8fb"/><stop offset="100%" stop-color="#f7e3ee"/>
+          <stop offset="0%" stop-color="#ffffff"/><stop offset="62%" stop-color="#fffafd"/><stop offset="100%" stop-color="#f6d6e6"/>
         </radialGradient>
         <radialGradient id="${U("g-petal-heart")}" cx="50%" cy="20%" r="70%">
           <stop offset="0%" stop-color="#fffdfa"/><stop offset="100%" stop-color="#f7e6c9"/>
@@ -2404,7 +2440,7 @@ em { font-style: normal; }
           <stop offset="0%" stop-color="#fdf4dd"/><stop offset="55%" stop-color="#f4d79c"/><stop offset="100%" stop-color="#e7c07c"/>
         </radialGradient>
         <linearGradient id="${U("g-leaf")}" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#2d4a45"/><stop offset="100%" stop-color="#162926"/>
+          <stop offset="0%" stop-color="#a8e7df"/><stop offset="100%" stop-color="#5fcfc4"/>
         </linearGradient>
         <radialGradient id="${U("g-halo")}" cx="50%" cy="50%" r="50%">
           <stop offset="0%" stop-color="#ffeaf3" stop-opacity=".9"/><stop offset="55%" stop-color="#f7b8d4" stop-opacity=".16"/><stop offset="100%" stop-color="#f7b8d4" stop-opacity="0"/>
@@ -2431,14 +2467,14 @@ em { font-style: normal; }
         <circle cx="${B}" cy="${B}" r="152" fill="${fillMap.halo}" filter="${fillMap.soft}"/>
       </g>
       <g class="bloom__stem">
-        <path d="M200 214 L203 320 L199 368 L197 320 Z" fill="rgba(150,175,160,.18)" stroke="rgba(150,180,158,.42)" stroke-width="1.3"/>
+        <path d="M200 214 L203 320 L199 368 L197 320 Z" fill="rgba(95,200,188,.16)" stroke="rgba(95,200,188,.55)" stroke-width="1.3"/>
         <path d="M200 258 C176 242 156 248 142 272 C164 284 188 278 200 258 Z" fill="${fillMap.leaf}" opacity=".6"/>
         <path d="M202 282 C228 266 250 272 262 298 C240 310 216 304 202 282 Z" fill="${fillMap.leaf}" opacity=".5"/>
       </g>
       <g class="bloom__budwrap" style="opacity:${budOpacity.toFixed(3)}">
-        <path d="M200 156 C214 166 222 180 222 191 C222 204 212 214 200 214 C188 214 178 204 178 191 C178 180 186 166 200 156 Z" fill="${fillMap.out}" stroke="rgba(198,172,190,.5)" stroke-width="1.2"/>
-        <path d="M200 158 C206 168 210 180 209 191 C208 201 204 208 200 212" fill="none" stroke="rgba(190,160,180,.45)" stroke-width="1"/>
-        <path d="M184 182 C192 188 208 188 216 182" fill="none" stroke="rgba(190,160,180,.28)" stroke-width="1"/>
+        <path d="M200 156 C214 166 222 180 222 191 C222 204 212 214 200 214 C188 214 178 204 178 191 C178 180 186 166 200 156 Z" fill="${fillMap.out}" stroke="rgba(244,143,177,.45)" stroke-width="1.2"/>
+        <path d="M200 158 C206 168 210 180 209 191 C208 201 204 208 200 212" fill="none" stroke="rgba(244,143,177,.4)" stroke-width="1"/>
+        <path d="M184 182 C192 188 208 188 216 182" fill="none" stroke="rgba(244,143,177,.25)" stroke-width="1"/>
       </g>
     `;
 
@@ -2478,7 +2514,7 @@ em { font-style: normal; }
     });
 
     scene += `<circle cx="200" cy="200" r="4.2" fill="#fdf6ea" class="bloom__dewdrop"/>`;
-    return `<svg viewBox="0 0 400 400" role="img" aria-label="栀子花开放进度"><g class="bloom__scene">${defs}${scene}</g></svg>`;
+    return `<svg viewBox="0 0 400 400" role="img" aria-label="花朵开放进度"><g class="bloom__scene">${defs}${scene}</g></svg>`;
   }
 
   let bloomSeq = 0;
@@ -2683,19 +2719,19 @@ em { font-style: normal; }
       out.push({
         name: "认同 × 身体",
         state: "ok",
-        text: "两者基本同步，说明你的内在认同与身体感受指向同一方向，结果的可信度较高。",
+        text: "两边基本同步喵，说明你的内在认同和身体感受指向同一个方向，结果比较可信。",
       });
     } else if (gap1 > 18) {
       out.push({
         name: "认同 × 身体",
         state: "note",
-        text: `认同（${d.identity.pct}）明显高于身体（${d.body.pct}）。你更清楚「我是谁」，但对身体的改造欲望还没跟上——这不矛盾，有些人先认同、后面对身体。`,
+        text: `认同（${d.identity.pct}）比身体（${d.body.pct}）高不少喵。你更清楚「我是谁」，但对身体的想改的冲动还没跟上——不矛盾，有人就是先认同、后面对身体。`,
       });
     } else {
       out.push({
         name: "认同 × 身体",
         state: "warn",
-        text: `身体（${d.body.pct}）明显高于认同（${d.identity.pct}）。身体的不适可能是先出现的线索，也可能被外貌焦虑放大；值得再看看「如果身体变了，我希望别人怎么称呼我」。`,
+        text: `身体（${d.body.pct}）比认同（${d.identity.pct}）高不少喵。身体的不舒服可能是先冒出来的线索，也可能被外貌焦虑放大了；可以再想想「如果身体变了，我希望别人怎么称呼我」。`,
       });
     }
 
@@ -2704,19 +2740,19 @@ em { font-style: normal; }
       out.push({
         name: "认同 × 社会角色",
         state: "ok",
-        text: "你在独处时怎么想，与你在人群里怎么站位，大体是一致的。",
+        text: "一个人时怎么想，和人前怎么站，大体是一致的喵。",
       });
     } else if (gap2 > 18) {
       out.push({
         name: "认同 × 社会角色",
         state: "note",
-        text: "内心的方向比社交中的表现更明确。你可能把真实的自己留在了独处时，社交里仍在扮演——这通常意味着安全感还没建立。",
+        text: "心里的方向比在人前的表现更明确喵。你可能把真实的一面留在了一个人的时候，社交里还在演——这通常说明安全感还没建立起来。",
       });
     } else {
       out.push({
         name: "认同 × 社会角色",
         state: "warn",
-        text: "你在关系里的不适比独处时更强。这既可能是性别问题，也可能与社交焦虑有关，值得分清「我是谁」和「别人怎么看我」这两件事。",
+        text: "你在关系里的不舒服比一个人时更明显喵。这可能是性别的事，也可能跟社交焦虑有关，值得把「我是谁」和「别人怎么看我」分开看。",
       });
     }
 
@@ -2724,19 +2760,19 @@ em { font-style: normal; }
       out.push({
         name: "内在阻力的影响",
         state: "warn",
-        text: `内在阻力偏高（${d.inhibition.pct}），它会把你的综合分往下压。也就是说，你的真实倾向可能比这个分数更高，只是被恐惧和自我怀疑盖住了。`,
+        text: `内在阻力偏高（${d.inhibition.pct}），会把你的总分往下压喵。也就是说，你真实的倾向可能比这个分数更高，只是被害怕和自我怀疑盖住了。`,
       });
     } else if (d.inhibition.pct <= 30) {
       out.push({
         name: "内在阻力的影响",
         state: "ok",
-        text: `内在阻力较低（${d.inhibition.pct}），你不太用羞耻或恐惧来驳回自己的感受，这让其他维度的信号更干净。`,
+        text: `内在阻力不高（${d.inhibition.pct}），你不太会用羞耻或害怕驳掉自己的感受，这让其他方面的信号更干净喵。`,
       });
     } else {
       out.push({
         name: "内在阻力的影响",
         state: "note",
-        text: `内在阻力处于中等（${d.inhibition.pct}），有些顾虑在起作用，但还没盖过你的判断。`,
+        text: `内在阻力中等（${d.inhibition.pct}），有些顾虑在起作用，但还没盖过你的判断喵。`,
       });
     }
 
@@ -2747,19 +2783,19 @@ em { font-style: normal; }
       out.push({
         name: "维度内部一致性",
         state: "warn",
-        text: "四个正向维度之间的落差很大。更常见的情况是「某几条线索很清楚，另几条几乎空白」，建议重点看你最高的那一维，而不是平均值。",
+        text: "四个正面的方面差得挺多喵。更常见的情况是「某几条线索很清楚，另几条几乎是空的」，建议多看看你最高的那一条，而不是平均值。",
       });
     } else if (d.identity.pct >= 55 && d.body.pct >= 55 && d.practical.pct >= 50) {
       out.push({
         name: "维度内部一致性",
         state: "ok",
-        text: "认同、身体与行动意愿同时偏高，三条线索互相支持，这在你这个分数段里是比较少见的一致性。",
+        text: "认同、身体、想行动的意愿同时偏高，三条线索互相撑着，在你这个分数段里算挺少见的一致喵。",
       });
     } else {
       out.push({
         name: "维度内部一致性",
         state: "note",
-        text: "各维度之间没有出现极端矛盾，但也没有形成完全一致的指向。属于仍在辨认、成形的阶段。",
+        text: "几个方面之间没有特别打架，但也没完全指向同一个方向喵。属于还在辨认、还在长出来的阶段。",
       });
     }
 
@@ -2811,7 +2847,7 @@ em { font-style: normal; }
     const host = $("#dimGrid");
     if (!host) return;
     host.innerHTML = D.DIMENSIONS.map((d, i) => {
-      const weight = d.weight < 0 ? "反向维度 · 减分项" : `权重 ${Math.round(d.weight * 100)}%`;
+      const weight = d.weight < 0 ? "反向的 · 会减分喵" : `占 ${Math.round(d.weight * 100)}% 喵`;
       return `
         <article class="dim-card" style="--dc:${d.accent}">
           <div class="dim-card__top">
@@ -2819,7 +2855,7 @@ em { font-style: normal; }
             <span class="dim-card__latin">${d.latin}</span>
           </div>
           <h3>${d.label}</h3>
-          <p>${d.high.text.split("。")[0]}。${d.key === "inhibition" ? "它测量的是拦住你的力量，而不是你的身份。" : ""}</p>
+          <p>${d.card}</p>
           <span class="dim-card__weight">${weight}</span>
         </article>`;
     }).join("");
@@ -2940,8 +2976,8 @@ em { font-style: normal; }
       btn.dataset.index = String(i);
       const barHue =
         item.kind === "scale"
-          ? `linear-gradient(180deg, rgba(247,184,212,${0.2 + i * 0.16}), rgba(111,201,242,${0.2 + i * 0.16}))`
-          : "rgba(255,255,255,.14)";
+          ? `linear-gradient(180deg, rgba(244,143,177,${0.25 + i * 0.15}), rgba(57,197,187,${0.25 + i * 0.15}))`
+          : "rgba(57,197,187,.35)";
       btn.innerHTML = `
         <span class="opt__key">${i + 1}</span>
         <span class="opt__label">${esc(label)}</span>
@@ -3157,15 +3193,15 @@ em { font-style: normal; }
     sorted.slice(0, 2).forEach((k) => {
       if (d[k].pct >= 55) tags.push(`<span class="tag tag--pink">${dimByKey[k].label} ${d[k].pct}</span>`);
     });
-    if (d.inhibition.pct >= 62) tags.push(`<span class="tag tag--blue">内在阻力偏高 ${d.inhibition.pct}</span>`);
-    if (r.spread >= 40) tags.push(`<span class="tag">维度差异较大</span>`);
-    if (r.spread < 22 && r.total >= 55) tags.push(`<span class="tag tag--pink">高一致性</span>`);
-    $("#verdictTags").innerHTML = tags.join("") || `<span class="tag">信号分散</span>`;
+    if (d.inhibition.pct >= 62) tags.push(`<span class="tag tag--blue">阻力有点大 ${d.inhibition.pct}</span>`);
+    if (r.spread >= 40) tags.push(`<span class="tag">几个方面差挺多喵</span>`);
+    if (r.spread < 22 && r.total >= 55) tags.push(`<span class="tag tag--pink">前后挺一致喵</span>`);
+    $("#verdictTags").innerHTML = tags.join("") || `<span class="tag">信号有点散喵</span>`;
 
     $("#resultStrip").textContent =
       r.total >= 63
-        ? `提醒：这份结果描述的是「你这次怎么回答」，不是「你是谁」。倾向明显也不代表你必须立刻做什么；倾向不明显也不代表你在否认。`
-        : `提醒：低分不是「不合格」。可能是这些题目还没碰到你真正的感受，也可能性别对你而言确实不是主要议题——两种都正常。`;
+        ? `提醒喵：这份结果说的是「你这次怎么答的」，不是「你是谁」。倾向明显，也不代表你现在就得做点什么；倾向不明显，也不代表你在骗自己。`
+        : `提醒喵：分低不是「不及格」。可能是这些题还没碰到你真正的感受，也可能性别对你来说本来就不是大事——两种都正常。`;
 
     mountBloom($("#bloomResult"), clamp((r.total / 100) * 5, 0, 5));
 
@@ -3197,8 +3233,8 @@ em { font-style: normal; }
 
     $("#careText").textContent =
       r.total >= 63
-        ? "你的答案指向一个相当清楚的方向。接下来最重要的不是继续确认，而是找到能支持你的人和信息——你不需要一个人把所有事想明白。"
-        : "无论这个数字是多少，你对这些问题的认真本身就有意义。允许自己不确定，也允许自己改变主意；没有人能替你定义你是谁。";
+        ? "你的答案指向一个挺清楚的方向喵。接下来最要紧的不是再测一遍，而是找到能支持你的人和信息——你不用一个人把所有事都想明白。"
+        : "不管这个数字是多少，你认真答完这些题本身就有意义喵。允许自己不确定，也允许自己改主意；没有人能替你定义你是谁。";
   }
 
   function animateNumber(el, target, ms) {
@@ -3278,12 +3314,12 @@ em { font-style: normal; }
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="五维倾向雷达图">
         <defs>
           <radialGradient id="radar-fill" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#f7b8d4" stop-opacity=".34"/>
-            <stop offset="100%" stop-color="#6fc9f2" stop-opacity=".1"/>
+            <stop offset="0%" stop-color="#f48fb1" stop-opacity=".3"/>
+            <stop offset="100%" stop-color="#39c5bb" stop-opacity=".16"/>
           </radialGradient>
         </defs>
         ${grid}
-        <polygon points="${shape}" fill="url(#radar-fill)" stroke="rgba(255,214,232,.9)" stroke-width="1.6" stroke-linejoin="round" class="radar__area"/>
+        <polygon points="${shape}" fill="url(#radar-fill)" stroke="rgba(244,143,177,.9)" stroke-width="1.6" stroke-linejoin="round" class="radar__area"/>
         ${dots}
         ${labels}
       </svg>`;
@@ -3353,32 +3389,32 @@ em { font-style: normal; }
     const d = r.dims;
     const list = [];
     if (d.identity.pct >= 60) {
-      list.push("<b>把「我是谁」写下来。</b>不用写给任何人看。写你希望别人怎么称呼你、希望过怎样的日常，越具体越好。");
+      list.push("<b>把「我是谁」写下来喵。</b>不用给任何人看。写你希望别人怎么叫你、想过什么样的日常，越具体越好。");
     } else if (d.identity.pct <= 35) {
-      list.push("<b>先不急着下结论。</b>这篇测试里没有说中你的部分，恰恰是线索——记下哪些题让你觉得「这根本不是我」。");
+      list.push("<b>先别急着下结论喵。</b>这次没说到你心里的那些题，本身就是线索——记下哪些题让你觉得「这根本不是我」。");
     } else {
-      list.push("<b>记录那些「突然确定」的瞬间。</b>哪一刻你最像自己？把它们攒起来，比反复做测试更有用。");
+      list.push("<b>把「突然确定」的瞬间记下来喵。</b>哪一刻的你最像自己？攒起来，比反复做测试有用多了。");
     }
     if (d.body.pct >= 60) {
-      list.push("<b>对身体的不适可以单独看。</b>如果它持续困扰你，正规医院的性别门诊或心理科能提供专业评估，比自己查资料更安全。");
+      list.push("<b>身体的不舒服，可以单独拿出来看喵。</b>如果它一直困扰你，正规医院的性别门诊或心理科能给出专业评估，比自己在网上查安全多了。");
     } else {
-      list.push("<b>从最小、最安全的改变开始。</b>一件衣服、一个发型、一个只有自己知道的昵称，都可以是试探。");
+      list.push("<b>从最小、最安全的改变开始喵。</b>一件衣服、一个发型、一个只有自己知道的昵称，都可以先试试。");
     }
     if (d.social.pct >= 60) {
-      list.push("<b>找一个可以说的人。</b>不一定是家人——网友、朋友、社群都行。被看见一次，比独自想一百遍更有力量。");
+      list.push("<b>找一个可以说的人喵。</b>不一定是家人——网友、朋友、社群都行。被看见一次，比一个人想一百遍管用。");
     } else {
-      list.push("<b>分清「我是谁」和「别人怎么看」。</b>社交里的不适有时来自性别，有时来自别的地方，值得慢慢分开。");
+      list.push("<b>把「我是谁」和「别人怎么看」分开喵。</b>社交里的不舒服，有时是因为性别，有时是别的原因，慢慢分就好。");
     }
     if (d.inhibition.pct >= 62) {
-      list.push("<b>给恐惧起个名字。</b>怕家人失望？怕被否定？怕自己「不配」？写下来之后，你会发现它比想象中具体，也比想象中可处理。");
-      list.push("<b>安全永远第一。</b>出柜不是义务，也不用赶时间。等到你有退路和支持的时候，再做决定。");
+      list.push("<b>给害怕起个名字喵。</b>怕家人失望？怕被说？怕自己「不配」？写下来你会发现，它比想象中具体，也比想象中好对付。");
+      list.push("<b>安全永远排第一喵。</b>出柜不是义务，也不用赶时间。等你有了退路和支持，再决定就好。");
     } else {
-      list.push("<b>给自己留一条退路。</b>无论走向哪里，保留可以反悔的空间，不是软弱，是成熟。");
+      list.push("<b>给自己留条退路喵。</b>不管走哪条路，留着可以反悔的余地，不是软弱，是成熟。");
     }
     if (r.total >= 63) {
-      list.push("<b>认真对待「之后」。</b>如果方向已经清楚，下一步是找信息、找人、找专业支持，而不是继续做测试确认。");
+      list.push("<b>认真想想「之后」喵。</b>方向如果已经清楚了，下一步是找信息、找人、找专业支持，而不是继续做测试来确认。");
     } else {
-      list.push("<b>允许它没有结论。</b>探索本身就有价值。三个月后再看这些题，你可能会有完全不同的答案。");
+      list.push("<b>允许它没有结论喵。</b>探索本身就有价值。三个月后再看这些题，你可能会答得完全不一样。");
     }
     host.innerHTML = pickSome(list, 4)
       .map((t) => `<li>${t}</li>`)
@@ -3392,7 +3428,7 @@ em { font-style: normal; }
     const r = state.result;
     if (!r) return "";
     const lines = [
-      "栀子 · MtF 性别倾向测试",
+      "猫窝测试 · MtF 性别倾向测试",
       `日期：${dateStamp()}`,
       `综合倾向指数：${r.total} / 100`,
       `倾向等级：${r.tier.title}（${r.tier.epithet}）`,
@@ -3400,10 +3436,10 @@ em { font-style: normal; }
       "五维分数：",
       ...D.DIMENSIONS.map((d) => `· ${d.label}：${r.dims[d.key].pct}`),
       "",
-      "你有意选择的自我描述：",
+      "你自己选的自我描述喵：",
       ...D.EXPLORE.filter((q) => r.explore[q.id] !== undefined).map((q) => `· ${q.title} → ${r.explore[q.id]}`),
       "",
-      "说明：本测试仅用于自我探索，不构成医学或心理诊断。",
+      "说明喵：这只是个自我探索的小测试，不构成医学或心理诊断。",
     ];
     return lines.join("\n");
   }
@@ -3412,7 +3448,7 @@ em { font-style: normal; }
     const text = resultText();
     try {
       await navigator.clipboard.writeText(text);
-      toast("结果已复制到剪贴板");
+      toast("结果已复制到剪贴板喵 🐾");
     } catch (e) {
       const ta = document.createElement("textarea");
       ta.value = text;
@@ -3422,9 +3458,9 @@ em { font-style: normal; }
       ta.select();
       try {
         document.execCommand("copy");
-        toast("结果已复制到剪贴板");
+        toast("结果已复制到剪贴板喵 🐾");
       } catch (err) {
-        toast("复制失败，可以改用保存海报");
+        toast("复制失败喵，可以改用保存海报");
       }
       document.body.removeChild(ta);
     }
@@ -3452,86 +3488,86 @@ em { font-style: normal; }
     const ctx = c.getContext("2d");
 
     const bg = ctx.createLinearGradient(0, 0, W, H);
-    bg.addColorStop(0, "#0a0b13");
-    bg.addColorStop(0.55, "#0e0f1b");
-    bg.addColorStop(1, "#120d16");
+    bg.addColorStop(0, "#ffeef5");
+    bg.addColorStop(0.55, "#f9fdfe");
+    bg.addColorStop(1, "#e0f7fa");
     ctx.fillStyle = bg;
     ctx.fillRect(0, 0, W, H);
 
     const glow1 = ctx.createRadialGradient(220, 150, 20, 220, 150, 620);
-    glow1.addColorStop(0, "rgba(111,201,242,.34)");
-    glow1.addColorStop(1, "rgba(111,201,242,0)");
+    glow1.addColorStop(0, "rgba(128,222,234,.75)");
+    glow1.addColorStop(1, "rgba(128,222,234,0)");
     ctx.fillStyle = glow1;
     ctx.fillRect(0, 0, W, H);
     const glow2 = ctx.createRadialGradient(900, 520, 20, 900, 520, 600);
-    glow2.addColorStop(0, "rgba(246,167,200,.3)");
-    glow2.addColorStop(1, "rgba(246,167,200,0)");
+    glow2.addColorStop(0, "rgba(244,143,177,.4)");
+    glow2.addColorStop(1, "rgba(244,143,177,0)");
     ctx.fillStyle = glow2;
     ctx.fillRect(0, 0, W, H);
 
     // ribbon
-    ["#3fa9f5", "#f7b8d4", "#fdf6f9", "#f7b8d4", "#3fa9f5"].forEach((col, i) => {
+    ["#39c5bb", "#f7b8d4", "#ffffff", "#f7b8d4", "#39c5bb"].forEach((col, i) => {
       ctx.fillStyle = col;
       ctx.fillRect((W / 5) * i, 0, W / 5 + 1, 8);
     });
 
     // frame
-    ctx.strokeStyle = "rgba(255,255,255,.13)";
+    ctx.strokeStyle = "rgba(57,197,187,.35)";
     ctx.lineWidth = 2;
     roundRect(ctx, 40, 40, W - 80, H - 80, 42);
     ctx.stroke();
 
     const sans = '"Microsoft YaHei", "PingFang SC", "Noto Sans SC", system-ui, sans-serif';
-    const serif = '"Songti SC", "Noto Serif SC", "SimSun", Georgia, serif';
+    const serif = '"Microsoft YaHei", "PingFang SC", "Noto Sans SC", system-ui, sans-serif';
 
-    ctx.fillStyle = "rgba(255,255,255,.42)";
+    ctx.fillStyle = "#7d7688";
     ctx.font = `500 20px ${sans}`;
     ctx.textAlign = "left";
-    ctx.fillText("GARDENIA · MtF SELF-REPORT", 88, 118);
+    ctx.fillText("CAT NEST · MtF SELF-REPORT", 88, 118);
     ctx.textAlign = "right";
     ctx.fillText(dateStamp(), W - 88, 118);
 
     ctx.textAlign = "left";
-    ctx.fillStyle = "rgba(255,255,255,.85)";
+    ctx.fillStyle = "#39c5bb";
     ctx.font = `500 30px ${serif}`;
-    ctx.fillText("栀子 · MtF 性别倾向测试", 88, 176);
+    ctx.fillText("猫窝测试 · MtF 性别倾向测试", 88, 176);
 
     // flower
     drawPosterFlower(ctx, W - 268, 300, 176);
 
     // label
-    ctx.fillStyle = "#f6a7c8";
+    ctx.fillStyle = "#f48fb1";
     ctx.font = `600 22px ${sans}`;
     ctx.fillText("我的自我描述", 88, 250);
-    ctx.fillStyle = "#ffffff";
+    ctx.fillStyle = "#3f3a45";
     ctx.font = `500 52px ${serif}`;
     wrapText(ctx, state.label || "还在探索", 88, 320, 560, 62, 2);
 
     // tier
-    ctx.fillStyle = "#f6a7c8";
+    ctx.fillStyle = "#f48fb1";
     ctx.font = `600 22px ${sans}`;
     ctx.fillText("倾向等级", 88, 450);
-    ctx.fillStyle = "#ffffff";
+    ctx.fillStyle = "#3f3a45";
     ctx.font = `500 46px ${serif}`;
     wrapText(ctx, r.tier.title, 88, 514, 620, 58, 2);
 
-    ctx.fillStyle = "rgba(214,208,224,.85)";
+    ctx.fillStyle = "rgba(93,87,102,.9)";
     ctx.font = `400 22px ${sans}`;
     wrapText(ctx, `「${r.tier.epithet}」`, 88, 574, 640, 36, 1);
 
     // score
-    ctx.fillStyle = "rgba(255,255,255,.5)";
+    ctx.fillStyle = "rgba(125,118,136,.8)";
     ctx.font = `600 20px ${sans}`;
     ctx.fillText("综合倾向指数", 88, 660);
-    ctx.fillStyle = "#ffffff";
+    ctx.fillStyle = "#3f3a45";
     ctx.font = `500 128px ${serif}`;
     ctx.fillText(String(r.total), 88, 776);
     const tw = ctx.measureText(String(r.total)).width;
-    ctx.fillStyle = "rgba(255,255,255,.4)";
+    ctx.fillStyle = "rgba(125,118,136,.7)";
     ctx.font = `500 28px ${sans}`;
     ctx.fillText("/ 100", 88 + tw + 18, 776);
 
-    ctx.strokeStyle = "rgba(255,255,255,.12)";
+    ctx.strokeStyle = "rgba(57,197,187,.28)";
     ctx.lineWidth = 1;
     ctx.beginPath();
     ctx.moveTo(88, 856);
@@ -3544,7 +3580,7 @@ em { font-style: normal; }
       const dim = dimByKey[k];
       const pct = r.dims[k].pct;
       const y = 912 + i * 70;
-      ctx.fillStyle = "rgba(255,255,255,.86)";
+      ctx.fillStyle = "rgba(63,58,69,.92)";
       ctx.font = `500 24px ${sans}`;
       ctx.textAlign = "left";
       ctx.fillText(dim.label, 88, y);
@@ -3553,7 +3589,7 @@ em { font-style: normal; }
       ctx.font = `500 26px ${serif}`;
       ctx.fillText(String(pct), W - 88, y);
       ctx.textAlign = "left";
-      ctx.fillStyle = "rgba(255,255,255,.1)";
+      ctx.fillStyle = "rgba(57,197,187,.16)";
       roundRect(ctx, 88, y + 16, W - 176, 8, 4);
       ctx.fill();
       if (pct > 0) {
@@ -3566,21 +3602,21 @@ em { font-style: normal; }
       }
     });
 
-    ctx.fillStyle = "rgba(255,255,255,.72)";
+    ctx.fillStyle = "rgba(93,87,102,.85)";
     ctx.font = `400 21px ${sans}`;
     wrapText(ctx, r.total >= 63 ? "这份结果只描述这次作答，不定义你是谁。" : "低分不代表你有问题，只说明这条路此刻不是主线。", 88, 1300, W - 176, 32, 2);
 
-    ctx.strokeStyle = "rgba(255,255,255,.1)";
+    ctx.strokeStyle = "rgba(57,197,187,.28)";
     ctx.beginPath();
     ctx.moveTo(88, 1348);
     ctx.lineTo(W - 88, 1348);
     ctx.stroke();
-    ctx.fillStyle = "rgba(255,255,255,.36)";
+    ctx.fillStyle = "rgba(125,118,136,.75)";
     ctx.font = `400 18px ${sans}`;
     ctx.textAlign = "left";
     ctx.fillText("仅供自我探索 · 不构成医学或心理诊断", 88, 1384);
     ctx.textAlign = "right";
-    ctx.fillText("GARDENIA · 50Q", W - 88, 1384);
+    ctx.fillText("CAT NEST · 50Q", W - 88, 1384);
 
     return c;
   }
@@ -3595,8 +3631,8 @@ em { font-style: normal; }
         toast("海报生成失败，请换个浏览器试试");
         return;
       }
-      download(blob, `栀子-MtF测试-${r.total}分-${dateStamp().replace(/\./g, "")}.png`);
-      toast("海报已保存");
+      download(blob, `猫窝测试-MtF测试-${r.total}分-${dateStamp().replace(/\./g, "")}.png`);
+      toast("海报已保存喵 🐾");
     }, "image/png");
   }
 
@@ -3636,9 +3672,9 @@ em { font-style: normal; }
     ctx.save();
     ctx.translate(cx, cy);
     const halo = ctx.createRadialGradient(0, 0, 10, 0, 0, R * 1.5);
-    halo.addColorStop(0, "rgba(255,235,244,.55)");
-    halo.addColorStop(0.6, "rgba(246,167,200,.14)");
-    halo.addColorStop(1, "rgba(246,167,200,0)");
+    halo.addColorStop(0, "rgba(255,236,245,.9)");
+    halo.addColorStop(0.6, "rgba(244,143,177,.22)");
+    halo.addColorStop(1, "rgba(244,143,177,0)");
     ctx.fillStyle = halo;
     ctx.beginPath();
     ctx.arc(0, 0, R * 1.5, 0, Math.PI * 2);
@@ -3648,10 +3684,10 @@ em { font-style: normal; }
     const depth = clamp(total / 100, 0.15, 1);
     // 外层先画、最内层后画：外层半透明白，中心才是暖色花心
     const layers = [
-      { n: 7, len: 0.9, w: 0.24, rot: 0.4, fill: "#f3e2ec", alpha: 0.62 },
-      { n: 6, len: 0.82, w: 0.23, rot: 0.12, fill: "#faeef4", alpha: 0.82 },
-      { n: 6, len: 0.66, w: 0.2, rot: 0.55, fill: "#fff8fb", alpha: 0.95 },
-      { n: 5, len: 0.44, w: 0.14, rot: 0.2, fill: "#fffaf4", alpha: 1 },
+      { n: 7, len: 0.9, w: 0.24, rot: 0.4, fill: "#f6c3d9", alpha: 0.8 },
+      { n: 6, len: 0.82, w: 0.23, rot: 0.12, fill: "#fbd4e5", alpha: 0.92 },
+      { n: 6, len: 0.66, w: 0.2, rot: 0.55, fill: "#fff0f6", alpha: 0.95 },
+      { n: 5, len: 0.44, w: 0.14, rot: 0.2, fill: "#fff8fb", alpha: 1 },
     ];
     layers.forEach((layer, li) => {
       const reveal = clamp(depth * 4 - li, 0, 1);
@@ -3662,7 +3698,7 @@ em { font-style: normal; }
         ctx.rotate(layer.rot + (Math.PI * 2 * i) / layer.n);
         ctx.globalAlpha = layer.alpha * reveal;
         ctx.fillStyle = layer.fill;
-        ctx.strokeStyle = "rgba(206,168,190,.3)";
+        ctx.strokeStyle = "rgba(232,116,158,.5)";
         ctx.lineWidth = 1.2;
         ctx.beginPath();
         const L = layer.len * scale;
@@ -3752,7 +3788,7 @@ em { font-style: normal; }
     });
     $("#resumeBtn").addEventListener("click", () => {
       if (state.saved) resumeTest(state.saved);
-      else toast("还没有未完成的测试");
+      else toast("还没有未完成的测试喵");
     });
 
     $("#nextBtn").addEventListener("click", goNext);
@@ -3830,7 +3866,7 @@ em { font-style: normal; }
     refreshHome();
     bind();
     // 调试/自动化入口：把当前结果海报导出为 dataURL，便于本地检查渲染
-    window.__gardeniaPoster = () => {
+    window.__catnestPoster = () => {
       if (!state.result) return null;
       const c = drawPosterCanvas();
       return c ? c.toDataURL("image/png") : null;
