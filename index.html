@@ -286,6 +286,44 @@
                 color: #999;
                 margin-top: 2px;
             }
+            .test-card {
+                background: rgba(255, 255, 255, 0.85);
+                border: 2px solid #ffb6c1;
+                border-radius: 16px;
+                padding: 20px;
+                margin: 20px auto;
+                max-width: 600px;
+                text-align: center;
+                box-shadow: 0 6px 16px rgba(135, 206, 250, 0.25);
+                }
+
+                .test-card h3 {
+                margin-top: 0;
+                color: #ff7eb3;
+                }
+
+                .test-card p {
+                color: #555;
+                font-size: 14px;
+                line-height: 1.6;
+                }
+
+                .test-jump-btn {
+                display: inline-block;
+                margin-top: 10px;
+                padding: 10px 24px;
+                background: linear-gradient(135deg, #ff9a9e 0%, #87cefa 100%);
+                color: #fff;
+                text-decoration: none;
+                border-radius: 25px;
+                font-weight: bold;
+                transition: transform 0.2s ease, box-shadow 0.2s ease;
+                }
+
+                .test-jump-btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 4px 12px rgba(255, 154, 158, 0.4);
+                }
         </style>
         <!--上面的是style-->
     </head>
@@ -326,6 +364,11 @@
                 </div>
                 <ul id="historyList" class="history-list"></ul>
             </div>
+                <div class="test-card">
+                    <h3>🌸 猫猫的小测试屋</h3>
+                    <p>想测测自己的属性倾向吗？点下面就可以直接传送过去啦，纯本地运行、不会上传任何隐私结果哦喵~</p>
+                    <a href="mtf-test.html" class="test-jump-btn">✨ 进入 MtF 小测试</a>
+                    </div>
            <script>
                 document.getElementById("meowForm").addEventListener("submit", async function(e) {
                     e.preventDefault();
